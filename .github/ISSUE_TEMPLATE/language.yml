@@ -1,0 +1,28 @@
+name: Persian wording suggestion
+description: Help improve natural Iranian Persian in real products
+title: "[Language]: "
+body:
+  - type: textarea
+    id: context
+    attributes:
+      label: Actual product context
+      description: Explain what the user sees, what the action does, and the intended audience.
+    validations:
+      required: true
+  - type: textarea
+    id: wording
+    attributes:
+      label: Current and suggested Persian
+      description: Include both expressions and why the proposed wording fits.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Public evidence (optional)
+      description: Relevant product, help page, or public source URL.
+  - type: textarea
+    id: extra
+    attributes:
+      label: Additional details
+      description: Share only redacted screenshots or content you may share publicly.

@@ -1,5 +1,5 @@
 # Iran-first research protocol
-Research target: at least 500 distinct apps with usable Persian listing text, not 500 links or category cards. Suggested quotas: football 90, other sports/fitness 90, tools 120, productivity/education 100, other domains 100. Count unique package IDs or verified app identifiers, not store duplicates. Record per-domain shortfalls, do not pad counts. Cafe Bazaar first; Myket second; first-party websites and actual UI screenshots/help third; multilingual global products as cross-checks. For scarce domains redistribute with disclosure.
+A broad research corpus is an ongoing goal: at least 500 distinct apps with usable Persian listing text, not 500 links or category cards. Do not fix universal scope to a small set of categories. Choose a stratified sample based on product purposes, user tasks, audience, platform, interaction types and uncertainty; record shortfalls. Count unique package IDs or verified app identifiers, not store duplicates. Cafe Bazaar first; Myket second; first-party websites and actual UI screenshots/help third; multilingual global products as cross-checks. For scarce domains redistribute with disclosure.
 
 ## Sources to investigate
 - https://cafebazaar.ir/ — primary marketplace; navigate current categories and actual app pages.
@@ -20,3 +20,7 @@ A bulk retrieval attempt failed due to network access in the build environment. 
 See [market-evidence.md](market-evidence.md) for the 12 distinct apps inspected in this pass, sources, terminology and limitations. The earlier build-status section documents v5, not a new verification claim. The 500-app target remains unmet. For the next permitted corpus collection, aim for a stratified sample of at least 200 additional unique packages; count only verified usable descriptions, record failed attempts, and cross-check UI terms against first-party sources. Avoid duplicate publishers dominating the sample. Review extracted candidate terms manually before adoption.
 
 For permitted local exports, see [corpus-import.md](corpus-import.md). Never interpret a synthetic unit-test dataset as app research.
+
+## v10 expanded research
+
+See [discovery](discovery.md) and [attributed observations](evidence-v10.csv). The 21 additional distinct Cafe Bazaar listing descriptions, one same-product Myket comparison and one first-party website were inspected as cached public text on 6 December 2026. Category indexes and unavailable pages are excluded from app counts. The new evidence tool supports local validation, search and deduplicated product coverage; no raw third-party descriptions are distributed. The 500-app corpus target remains unmet.
