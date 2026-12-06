@@ -1,0 +1,17 @@
+# Native Iranian Persian writing
+Write for the actual Iranian audience. Standard written Persian with natural conversational structure is the default, not colloquial spelling. Use «می‌توانید» rather than «می‌تونی» unless the brand explicitly adopts informal speech. Omit «شما» where the sentence is natural without it. Avoid routine «کاربر گرامی»، «لطفاً»، «می‌باشد»، «گردید»، «نمودن»، «مبادرت»، «در راستای»، «قادر خواهید بود». These are contextual warnings, not banned words in every situation.
+
+## Semantic distinctions
+Cancel a pending action = لغو; decline or leave a flow = انصراف; close modal = بستن; leave account = خروج از حساب; discard unsaved changes = صرف‌نظر از تغییرات or خروج بدون ذخیره; delete = حذف; detach = حذف از فهرست. Submit = ثبت for a record, ارسال for transmission. Confirm = تأیید; apply = اعمال for settings, استفاده از for a coupon. Clear = پاک کردن; reset = بازنشانی; restore = بازیابی; undo = لغو آخرین تغییر or بازگرداندن. Save money = صرفه‌جویی, not ذخیره. Track order = پیگیری سفارش; track location = ردیابی موقعیت; follow person = دنبال کردن. Return to page = بازگشت; return goods = مرجوعی; refund = بازپرداخت وجه; refund ticket = استرداد بلیت. Never use کنار کشیدن for generic Cancel.
+
+## Natural syntax and collocations
+Prefer direct verbs over chains of nominalizations. Do not translate English articles, possessives or passive constructions mechanically. Translate idioms by purpose, not image. A headline may be short; a legal clause must preserve every qualification. Do not insert unnecessary subjects, intensifiers or repeated honorifics. Use familiar word combinations, e.g. ثبت سفارش، پرداخت قبض، تغییر رمز عبور، پیگیری درخواست. Read the final sentence without English context.
+
+## Component patterns
+Button: «ذخیره تغییرات» not «تغییرات خود را ذخیره نمایید». Dialog: name decision, consequence, explicit primary action and safe secondary action. Error: «فایل بارگذاری نشد. دوباره تلاش کنید.» Do not invent reasons. Empty: «هنوز سفارشی ثبت نکرده‌اید.» Add next step if useful. Success: «تغییرات ذخیره شد.» only after success. Loading: «در حال بارگذاری…» if meaningful. Push: meaningful outside original screen. Form: short label, example when useful, actionable validation. Marketing: benefits in natural Persian, no invented promises, literal slogans or keyword stuffing. Accessibility: describe purpose rather than position or appearance alone.
+
+## Orthography
+Use Persian ی and ک, Persian punctuation ، ؛ ؟ and «…» where appropriate. Apply consistent نیم‌فاصله: می‌شود، نمی‌توانید، ثبت‌نام، به‌روزرسانی، فایل‌ها، انتخاب‌شده. Do not mechanically join all compounds. Adopt one accepted spelling for variants such as جست‌وجو/جستجو and گفت‌وگو/گفتگو; match approved product style. Keep standard Persian spacing and avoid redundant punctuation. After a number, the counted noun generally stays singular: ۳ فایل. Preserve names and their approved spelling.
+
+## Iranian formats
+Use locale-aware formatting, not hardcoded digit conversion. Persian numerals are a prose default; preserve technical input, identifiers, card numbers, URLs, OTPs, exact copyable data and source conventions. Verify تومان vs ریال; never assume or silently convert. Confirm actual calendar (شمسی، میلادی، قمری), timezone, week start, date/time format and units. Do not change numerical meaning. Keep financial, medical, safety and legal content exact; request qualified review for high-stakes copy.

@@ -1,0 +1,951 @@
+﻿domain,concept,persian,evidence
+football,Live scores,نتایج زنده,HOUSE_STYLE
+football,Fixtures,برنامه بازی‌ها,HOUSE_STYLE
+football,Standings,جدول رده‌بندی,HOUSE_STYLE
+football,League table,جدول لیگ,HOUSE_STYLE
+football,Matchday,روز بازی,HOUSE_STYLE
+football,Matchweek,هفته لیگ,HOUSE_STYLE
+football,Kick-off,شروع بازی,HOUSE_STYLE
+football,Half-time,پایان نیمه اول,HOUSE_STYLE
+football,Full-time,پایان بازی,HOUSE_STYLE
+football,Stoppage time,وقت‌های تلف‌شده,HOUSE_STYLE
+football,Extra time,وقت اضافه,HOUSE_STYLE
+football,Postponed,به تعویق افتاده,HOUSE_STYLE
+football,Cancelled,لغوشده,HOUSE_STYLE
+football,Abandoned,نیمه‌تمام,HOUSE_STYLE
+football,Suspended match,بازی متوقف‌شده,HOUSE_STYLE
+football,Home team,تیم میزبان,HOUSE_STYLE
+football,Away team,تیم مهمان,HOUSE_STYLE
+football,Starting XI,ترکیب اصلی,HOUSE_STYLE
+football,Bench,بازیکنان ذخیره,HOUSE_STYLE
+football,Formation,آرایش تیم,HOUSE_STYLE
+football,Substitution,تعویض,HOUSE_STYLE
+football,Possession,مالکیت توپ,HOUSE_STYLE
+football,Shots,شوت‌ها,HOUSE_STYLE
+football,Shots on target,شوت در چارچوب,HOUSE_STYLE
+football,Expected goals,گل مورد انتظار (xG),HOUSE_STYLE
+football,Big chances,موقعیت‌های جدی گلزنی,HOUSE_STYLE
+football,Clean sheet,کلین‌شیت,HOUSE_STYLE
+football,Save,مهار,HOUSE_STYLE
+football,Assist,پاس گل,HOUSE_STYLE
+football,Goal difference,تفاضل گل,HOUSE_STYLE
+football,Goals for,گل زده,HOUSE_STYLE
+football,Goals against,گل خورده,HOUSE_STYLE
+football,Top scorer,برترین گلزن,HOUSE_STYLE
+football,Own goal,گل به خودی,HOUSE_STYLE
+football,Offside,آفساید,HOUSE_STYLE
+football,Corner,کرنر,HOUSE_STYLE
+football,Penalty shootout,ضربات پنالتی,HOUSE_STYLE
+football,Free kick,ضربه آزاد,HOUSE_STYLE
+football,Set piece,ضربه ایستگاهی,HOUSE_STYLE
+football,Yellow card,کارت زرد,HOUSE_STYLE
+football,Red card,کارت قرمز,HOUSE_STYLE
+football,Referee,داور,HOUSE_STYLE
+football,VAR,کمک‌داور ویدئویی (VAR),HOUSE_STYLE
+football,Head to head,دیدارهای رودررو,HOUSE_STYLE
+football,Recent form,عملکرد اخیر,HOUSE_STYLE
+football,Match preview,پیش‌بازی,HOUSE_STYLE
+football,Match report,گزارش بازی,HOUSE_STYLE
+football,Highlights,خلاصه بازی,HOUSE_STYLE
+football,Transfer window,پنجره نقل‌وانتقالات,HOUSE_STYLE
+football,Loan transfer,انتقال قرضی,HOUSE_STYLE
+football,Injured,مصدوم,HOUSE_STYLE
+football,Suspended player,بازیکن محروم,HOUSE_STYLE
+football,Group stage,مرحله گروهی,HOUSE_STYLE
+football,Knockout stage,مرحله حذفی,HOUSE_STYLE
+football,Round of 16,یک‌هشتم نهایی,HOUSE_STYLE
+football,Quarter-final,یک‌چهارم نهایی,HOUSE_STYLE
+football,Semi-final,نیمه‌نهایی,HOUSE_STYLE
+football,Final,فینال,HOUSE_STYLE
+football,Aggregate score,نتیجه مجموع دو بازی,HOUSE_STYLE
+football,Promotion,صعود,HOUSE_STYLE
+football,Relegation,سقوط,HOUSE_STYLE
+football,Runner-up,نایب‌قهرمان,HOUSE_STYLE
+football,Fantasy team,تیم فانتزی,HOUSE_STYLE
+football,Captain,کاپیتان,HOUSE_STYLE
+football,Prediction,پیش‌بینی,HOUSE_STYLE
+football,Derby,دربی,HOUSE_STYLE
+football,Fan banter,کری‌خوانی,HOUSE_STYLE
+football,Follow team,دنبال کردن تیم,HOUSE_STYLE
+football,Live commentary,گزارش لحظه‌به‌لحظه,HOUSE_STYLE
+football,Match notifications,اعلان‌های بازی,HOUSE_STYLE
+football,Lineups unavailable,ترکیب تیم‌ها هنوز در دسترس نیست,HOUSE_STYLE
+sports,Workout,تمرین,HOUSE_STYLE
+sports,Exercise,حرکت ورزشی,HOUSE_STYLE
+sports,Workout plan,برنامه تمرینی,HOUSE_STYLE
+sports,Set,ست,HOUSE_STYLE
+sports,Repetition,تکرار,HOUSE_STYLE
+sports,Rest interval,زمان استراحت,HOUSE_STYLE
+sports,Warm-up,گرم‌کردن,HOUSE_STYLE
+sports,Cool-down,سردکردن,HOUSE_STYLE
+sports,Stretching,حرکات کششی,HOUSE_STYLE
+sports,Strength training,تمرین قدرتی,HOUSE_STYLE
+sports,Cardio,تمرین هوازی,HOUSE_STYLE
+sports,Bodyweight workout,تمرین با وزن بدن,HOUSE_STYLE
+sports,Muscle group,گروه عضلانی,HOUSE_STYLE
+sports,Correct form,اجرای صحیح حرکت,HOUSE_STYLE
+sports,Personal best,رکورد شخصی,HOUSE_STYLE
+sports,Recovery,ریکاوری,HOUSE_STYLE
+sports,Rest day,روز استراحت,HOUSE_STYLE
+sports,Weight loss,کاهش وزن,HOUSE_STYLE
+sports,Fat loss,چربی‌سوزی,HOUSE_STYLE
+sports,Muscle gain,عضله‌سازی,HOUSE_STYLE
+sports,Body composition,ترکیب بدنی,HOUSE_STYLE
+sports,Calorie intake,کالری دریافتی,HOUSE_STYLE
+sports,Calories burned,کالری سوزانده‌شده,HOUSE_STYLE
+sports,Macronutrients,درشت‌مغذی‌ها,HOUSE_STYLE
+sports,Protein,پروتئین,HOUSE_STYLE
+sports,Carbohydrate,کربوهیدرات,HOUSE_STYLE
+sports,Meal log,ثبت وعده غذایی,HOUSE_STYLE
+sports,Water intake,میزان مصرف آب,HOUSE_STYLE
+sports,Step counter,قدم‌شمار,HOUSE_STYLE
+sports,Pace,سرعت متوسط در واحد مسافت (متناسب با واحد),HOUSE_STYLE
+sports,Heart rate,ضربان قلب,HOUSE_STYLE
+sports,Distance,مسافت,HOUSE_STYLE
+sports,Elevation gain,افزایش ارتفاع,HOUSE_STYLE
+sports,Lap,دور,HOUSE_STYLE
+sports,Training load,فشار تمرین,HOUSE_STYLE
+sports,Volleyball set,ست,HOUSE_STYLE
+sports,Basketball quarter,کوارتر,HOUSE_STYLE
+sports,Rebound,ریباند,HOUSE_STYLE
+sports,Three-pointer,پرتاب سه‌امتیازی,HOUSE_STYLE
+sports,Tennis tie-break,تای‌بریک,HOUSE_STYLE
+sports,Match point,امتیاز پایان مسابقه,HOUSE_STYLE
+sports,Race qualifying,مرحله تعیین خط,HOUSE_STYLE
+sports,Pit stop,پیت‌استاپ,HOUSE_STYLE
+sports,Club membership,عضویت در باشگاه,HOUSE_STYLE
+sports,Book a court,رزرو زمین,HOUSE_STYLE
+sports,Friendly match,بازی دوستانه,HOUSE_STYLE
+sports,Team roster,فهرست بازیکنان,HOUSE_STYLE
+productivity,Task,کار,HOUSE_STYLE
+productivity,Subtask,کار فرعی,HOUSE_STYLE
+productivity,Task list,فهرست کارها,HOUSE_STYLE
+productivity,Due date,مهلت انجام,HOUSE_STYLE
+productivity,Deadline,مهلت,HOUSE_STYLE
+productivity,Overdue,عقب‌افتاده,HOUSE_STYLE
+productivity,Priority,اولویت,HOUSE_STYLE
+productivity,Recurring task,کار تکرارشونده,HOUSE_STYLE
+productivity,Reminder,یادآور,HOUSE_STYLE
+productivity,Reminder time,زمان یادآوری,HOUSE_STYLE
+productivity,Snooze reminder,یادآوری دوباره در زمانی دیگر,HOUSE_STYLE
+productivity,Habit,عادت,HOUSE_STYLE
+productivity,Routine,روتین,HOUSE_STYLE
+productivity,Streak,روزهای پیاپی,HOUSE_STYLE
+productivity,Daily goal,هدف روزانه,HOUSE_STYLE
+productivity,Focus session,جلسه تمرکز,HOUSE_STYLE
+productivity,Pomodoro timer,تایمر پومودورو,HOUSE_STYLE
+productivity,Break,استراحت,HOUSE_STYLE
+productivity,Calendar,تقویم,HOUSE_STYLE
+productivity,Solar Hijri,تقویم شمسی,HOUSE_STYLE
+productivity,Gregorian,تقویم میلادی,HOUSE_STYLE
+productivity,Lunar Hijri,تقویم قمری,HOUSE_STYLE
+productivity,All-day event,رویداد تمام‌روز,HOUSE_STYLE
+productivity,Recurring event,رویداد تکرارشونده,HOUSE_STYLE
+productivity,Agenda,برنامه روزانه,HOUSE_STYLE
+productivity,Time block,بازه زمانی,HOUSE_STYLE
+productivity,Note,یادداشت,HOUSE_STYLE
+productivity,Notebook,دفترچه یادداشت,HOUSE_STYLE
+productivity,Pinned note,یادداشت سنجاق‌شده,HOUSE_STYLE
+productivity,Checklist,چک‌لیست,HOUSE_STYLE
+productivity,Journal,دفتر روزانه,HOUSE_STYLE
+productivity,Goal setting,هدف‌گذاری,HOUSE_STYLE
+productivity,Progress,پیشرفت,HOUSE_STYLE
+productivity,Flashcard,فلش‌کارت,HOUSE_STYLE
+productivity,Spaced repetition,مرور فاصله‌دار,HOUSE_STYLE
+productivity,Quiz,آزمون کوتاه,HOUSE_STYLE
+productivity,Assignment,تکلیف,HOUSE_STYLE
+productivity,Grade,نمره,HOUSE_STYLE
+productivity,Study plan,برنامه مطالعه,HOUSE_STYLE
+productivity,Course,دوره آموزشی,HOUSE_STYLE
+productivity,Lesson,درس,HOUSE_STYLE
+productivity,Certificate,گواهی پایان دوره,HOUSE_STYLE
+productivity,Class schedule,برنامه کلاسی,HOUSE_STYLE
+productivity,Exam date,تاریخ آزمون,HOUSE_STYLE
+productivity,Mark complete,علامت‌گذاری به‌عنوان انجام‌شده,HOUSE_STYLE
+productivity,Move to tomorrow,انتقال به فردا,HOUSE_STYLE
+tools,File,فایل,HOUSE_STYLE
+tools,Folder,پوشه,HOUSE_STYLE
+tools,File manager,مدیریت فایل‌ها,HOUSE_STYLE
+tools,Internal storage,حافظه داخلی,HOUSE_STYLE
+tools,Free space,فضای خالی,HOUSE_STYLE
+tools,File transfer,انتقال فایل,HOUSE_STYLE
+tools,Cut,برش,HOUSE_STYLE
+tools,Copy,کپی,HOUSE_STYLE
+tools,Paste,جای‌گذاری,HOUSE_STYLE
+tools,Compress,فشرده‌سازی,HOUSE_STYLE
+tools,Extract archive,خارج کردن از حالت فشرده,HOUSE_STYLE
+tools,Backup,نسخه پشتیبان,HOUSE_STYLE
+tools,Back up,تهیه نسخه پشتیبان,HOUSE_STYLE
+tools,Restore,بازیابی,HOUSE_STYLE
+tools,Sync,همگام‌سازی,HOUSE_STYLE
+tools,Cloud storage,فضای ابری,HOUSE_STYLE
+tools,Scan document,اسکن سند,HOUSE_STYLE
+tools,OCR,تشخیص متن از تصویر (OCR),HOUSE_STYLE
+tools,Image to text,تبدیل عکس به متن,HOUSE_STYLE
+tools,Speech to text,تبدیل صدا به متن,HOUSE_STYLE
+tools,Text to speech,تبدیل متن به گفتار,HOUSE_STYLE
+tools,Voice typing,تایپ صوتی,HOUSE_STYLE
+tools,Voice recorder,ضبط صدا,HOUSE_STYLE
+tools,Screen recorder,ضبط صفحه‌نمایش,HOUSE_STYLE
+tools,QR code,کد QR,HOUSE_STYLE
+tools,Barcode scanner,بارکدخوان,HOUSE_STYLE
+tools,Merge PDF,ادغام فایل‌های PDF,HOUSE_STYLE
+tools,Split PDF,تقسیم فایل PDF,HOUSE_STYLE
+tools,Compress PDF,کم‌کردن حجم PDF,HOUSE_STYLE
+tools,Crop image,برش تصویر,HOUSE_STYLE
+tools,Resize image,تغییر اندازه تصویر,HOUSE_STYLE
+tools,Resolution,وضوح تصویر,HOUSE_STYLE
+tools,Aspect ratio,نسبت تصویر,HOUSE_STYLE
+tools,Rotate,چرخاندن,HOUSE_STYLE
+tools,Flip,قرینه کردن,HOUSE_STYLE
+tools,Playback speed,سرعت پخش,HOUSE_STYLE
+tools,Trim video,برش ویدئو,HOUSE_STYLE
+tools,Extract audio,استخراج صدا,HOUSE_STYLE
+tools,Remote access,دسترسی از راه دور,HOUSE_STYLE
+tools,Hotspot,نقطه اتصال,HOUSE_STYLE
+tools,Flashlight,چراغ‌قوه,HOUSE_STYLE
+tools,Compass,قطب‌نما,HOUSE_STYLE
+tools,Unit converter,مبدل واحد,HOUSE_STYLE
+tools,Scientific calculator,ماشین‌حساب علمی,HOUSE_STYLE
+tools,Clipboard,حافظه موقت,HOUSE_STYLE
+tools,App lock,قفل برنامه,HOUSE_STYLE
+tools,Fingerprint,اثر انگشت,HOUSE_STYLE
+tools,Password generator,رمزساز,HOUSE_STYLE
+tools,Malware,بدافزار,HOUSE_STYLE
+tools,Permission,مجوز,HOUSE_STYLE
+tools,Install,نصب,HOUSE_STYLE
+tools,Uninstall,حذف برنامه,HOUSE_STYLE
+tools,Update,به‌روزرسانی,HOUSE_STYLE
+tools,Release notes,تغییرات نسخه,HOUSE_STYLE
+commerce,Cart,سبد خرید,HOUSE_STYLE
+commerce,Checkout,تکمیل خرید,HOUSE_STYLE
+commerce,Place order,ثبت سفارش,HOUSE_STYLE
+commerce,Order tracking,پیگیری سفارش,HOUSE_STYLE
+commerce,Delivery fee,هزینه ارسال,HOUSE_STYLE
+commerce,Pickup,دریافت حضوری,HOUSE_STYLE
+commerce,Courier,پیک,HOUSE_STYLE
+commerce,Out of stock,ناموجود,HOUSE_STYLE
+commerce,Wishlist,علاقه‌مندی‌ها,HOUSE_STYLE
+commerce,Coupon,کد تخفیف,HOUSE_STYLE
+commerce,Return goods,مرجوعی کالا,HOUSE_STYLE
+commerce,Refund,بازپرداخت وجه,HOUSE_STYLE
+commerce,Invoice,فاکتور,HOUSE_STYLE
+commerce,Receipt,رسید,HOUSE_STYLE
+commerce,Subtotal,جمع مبلغ کالاها,HOUSE_STYLE
+commerce,Total,مبلغ کل,HOUSE_STYLE
+commerce,Installment,قسط,HOUSE_STYLE
+commerce,Balance,موجودی,HOUSE_STYLE
+commerce,Account balance,مانده حساب,HOUSE_STYLE
+commerce,Transfer funds,انتقال وجه,HOUSE_STYLE
+commerce,Card to card,کارت‌به‌کارت,HOUSE_STYLE
+commerce,Dynamic password,رمز پویا,HOUSE_STYLE
+commerce,Transaction,تراکنش,HOUSE_STYLE
+commerce,Tracking code,کد پیگیری,HOUSE_STYLE
+commerce,Settlement,تسویه,HOUSE_STYLE
+commerce,Wallet,کیف پول,HOUSE_STYLE
+commerce,Top up wallet,افزایش موجودی کیف پول,HOUSE_STYLE
+commerce,Withdraw,برداشت وجه,HOUSE_STYLE
+commerce,Pay bill,پرداخت قبض,HOUSE_STYLE
+commerce,Bill ID,شناسه قبض,HOUSE_STYLE
+commerce,Payment ID,شناسه پرداخت,HOUSE_STYLE
+commerce,Receivables,دریافتنی‌ها,HOUSE_STYLE
+commerce,Payables,پرداختنی‌ها,HOUSE_STYLE
+commerce,Inventory,موجودی انبار,HOUSE_STYLE
+commerce,Stocktaking,انبارگردانی,HOUSE_STYLE
+commerce,Quote,پیش‌فاکتور,HOUSE_STYLE
+commerce,Sales lead,سرنخ فروش,HOUSE_STYLE
+commerce,Subscription,اشتراک,HOUSE_STYLE
+commerce,Renew,تمدید,HOUSE_STYLE
+commerce,Plan upgrade,ارتقای اشتراک,HOUSE_STYLE
+commerce,Origin,مبدأ,HOUSE_STYLE
+commerce,Destination,مقصد,HOUSE_STYLE
+commerce,Ride request,درخواست سفر,HOUSE_STYLE
+commerce,Fare,کرایه سفر,HOUSE_STYLE
+commerce,Route,مسیر,HOUSE_STYLE
+commerce,Traffic,ترافیک,HOUSE_STYLE
+commerce,Ticket refund,استرداد بلیت,HOUSE_STYLE
+commerce,Booking,رزرو,HOUSE_STYLE
+commerce,Round trip,رفت‌وبرگشت,HOUSE_STYLE
+commerce,Departure date,تاریخ رفت,HOUSE_STYLE
+commerce,Return date,تاریخ برگشت,HOUSE_STYLE
+commerce,Hotel check-in,ورود به هتل,HOUSE_STYLE
+commerce,Hotel check-out,خروج از هتل,HOUSE_STYLE
+commerce,SIM card,سیم‌کارت,HOUSE_STYLE
+commerce,Prepaid,اعتباری,HOUSE_STYLE
+commerce,Postpaid,دائمی,HOUSE_STYLE
+commerce,Mobile top-up,شارژ سیم‌کارت,HOUSE_STYLE
+commerce,Data package,بسته اینترنت,HOUSE_STYLE
+commerce,Remaining data,حجم باقی‌مانده اینترنت,HOUSE_STYLE
+commerce,Roaming,رومینگ,HOUSE_STYLE
+commerce,Job seeker,کارجو,HOUSE_STYLE
+commerce,Employer,کارفرما,HOUSE_STYLE
+commerce,Resume,رزومه,HOUSE_STYLE
+commerce,Job posting,آگهی استخدام,HOUSE_STYLE
+commerce,Remote work,دورکاری,HOUSE_STYLE
+digital,Cancel,لغو,HOUSE_STYLE
+digital,Opt out,انصراف,HOUSE_STYLE
+digital,Close,بستن,HOUSE_STYLE
+digital,Back,بازگشت,HOUSE_STYLE
+digital,Continue,ادامه,HOUSE_STYLE
+digital,Save,ذخیره,HOUSE_STYLE
+digital,Submit,ثبت,HOUSE_STYLE
+digital,Send,ارسال,HOUSE_STYLE
+digital,Apply,اعمال,HOUSE_STYLE
+digital,Delete,حذف,HOUSE_STYLE
+digital,Edit,ویرایش,HOUSE_STYLE
+digital,Sign up,ثبت‌نام,HOUSE_STYLE
+digital,Sign in,ورود,HOUSE_STYLE
+digital,Sign out,خروج از حساب,HOUSE_STYLE
+digital,Account,حساب کاربری,HOUSE_STYLE
+digital,Profile,پروفایل,HOUSE_STYLE
+digital,Password,رمز عبور,HOUSE_STYLE
+digital,Verification code,کد تأیید,HOUSE_STYLE
+digital,Passkey,کلید عبور,HOUSE_STYLE
+digital,Two-factor authentication,احراز هویت دومرحله‌ای,HOUSE_STYLE
+digital,Settings,تنظیمات,HOUSE_STYLE
+digital,Notifications,اعلان‌ها,HOUSE_STYLE
+digital,Search,جست‌وجو,HOUSE_STYLE
+digital,Filter,فیلتر,HOUSE_STYLE
+digital,Sort,مرتب‌سازی,HOUSE_STYLE
+digital,Dashboard,داشبورد,HOUSE_STYLE
+digital,Workspace,فضای کاری,HOUSE_STYLE
+digital,Team,تیم,HOUSE_STYLE
+digital,Role,نقش,HOUSE_STYLE
+digital,Access level,سطح دسترسی,HOUSE_STYLE
+digital,Invite,دعوت,HOUSE_STYLE
+digital,Audit log,گزارش فعالیت‌ها,HOUSE_STYLE
+digital,Report,گزارش,HOUSE_STYLE
+digital,Metric,شاخص,HOUSE_STYLE
+digital,Chart,نمودار,HOUSE_STYLE
+digital,Export,خروجی گرفتن,HOUSE_STYLE
+digital,Import,وارد کردن داده‌ها,HOUSE_STYLE
+digital,API key,کلید API,HOUSE_STYLE
+digital,Webhook,وب‌هوک,HOUSE_STYLE
+digital,Workflow,گردش کار,HOUSE_STYLE
+digital,Automation,اتوماسیون,HOUSE_STYLE
+digital,Trigger,رویداد آغازگر,HOUSE_STYLE
+digital,AI assistant,دستیار هوش مصنوعی,HOUSE_STYLE
+digital,Prompt,پرامپت,HOUSE_STYLE
+digital,Model,مدل,HOUSE_STYLE
+digital,Generate,تولید,HOUSE_STYLE
+digital,Regenerate,تولید دوباره,HOUSE_STYLE
+digital,Usage limit,محدودیت استفاده,HOUSE_STYLE
+digital,Rate limit,محدودیت تعداد درخواست,HOUSE_STYLE
+digital,Chat,گفت‌وگو,HOUSE_STYLE
+digital,Feed,فید,HOUSE_STYLE
+digital,Post,پست,HOUSE_STYLE
+digital,Story,استوری,HOUSE_STYLE
+digital,Caption,توضیح پست,HOUSE_STYLE
+digital,Comment,دیدگاه,HOUSE_STYLE
+digital,Follower,دنبال‌کننده,HOUSE_STYLE
+digital,Mute,بی‌صدا کردن,HOUSE_STYLE
+digital,Block,مسدود کردن,HOUSE_STYLE
+digital,Report abuse,گزارش تخلف,HOUSE_STYLE
+digital,Live stream,پخش زنده,HOUSE_STYLE
+digital,Subtitle,زیرنویس,HOUSE_STYLE
+digital,Episode,قسمت,HOUSE_STYLE
+digital,Season,فصل,HOUSE_STYLE
+digital,Continue watching,ادامه تماشا,HOUSE_STYLE
+digital,Support,پشتیبانی,HOUSE_STYLE
+digital,Support ticket,درخواست پشتیبانی,HOUSE_STYLE
+digital,FAQ,پرسش‌های پرتکرار,HOUSE_STYLE
+digital,Privacy,حریم خصوصی,HOUSE_STYLE
+digital,Consent,رضایت,HOUSE_STYLE
+digital,Terms of service,شرایط استفاده از خدمات,HOUSE_STYLE
+digital,Accessibility,دسترس‌پذیری,HOUSE_STYLE
+digital,Screen reader,صفحه‌خوان,HOUSE_STYLE
+digital,Pending,در انتظار,HOUSE_STYLE
+digital,Processing,در حال پردازش,HOUSE_STYLE
+digital,Queued,در صف,HOUSE_STYLE
+digital,Failed,ناموفق,HOUSE_STYLE
+digital,Draft,پیش‌نویس,HOUSE_STYLE
+digital,Archived,بایگانی‌شده,HOUSE_STYLE
+digital,Retry,تلاش دوباره,HOUSE_STYLE
+football,Played,بازی‌های انجام‌شده,HOUSE_STYLE
+football,Won,برد,HOUSE_STYLE
+football,Drawn,مساوی,HOUSE_STYLE
+football,Lost,باخت,HOUSE_STYLE
+football,Points deduction,کسر امتیاز,HOUSE_STYLE
+football,Games in hand,بازی‌های معوقه,HOUSE_STYLE
+football,Qualification zone,منطقه صعود,HOUSE_STYLE
+football,Relegation zone,منطقه سقوط,HOUSE_STYLE
+football,Play-off,پلی‌آف,HOUSE_STYLE
+football,First leg,بازی رفت,HOUSE_STYLE
+football,Second leg,بازی برگشت,HOUSE_STYLE
+football,Round robin,مسابقات دوره‌ای,HOUSE_STYLE
+football,Group draw,قرعه‌کشی گروه‌ها,HOUSE_STYLE
+football,Seeded teams,تیم‌های سیدبندی‌شده,HOUSE_STYLE
+football,Host nation,کشور میزبان,HOUSE_STYLE
+football,Neutral venue,زمین بی‌طرف,HOUSE_STYLE
+football,Attendance,تعداد تماشاگران,HOUSE_STYLE
+football,Capacity,ظرفیت ورزشگاه,HOUSE_STYLE
+football,Match officials,تیم داوری,HOUSE_STYLE
+football,Goalkeeper,دروازه‌بان,HOUSE_STYLE
+football,Centre-back,مدافع میانی,HOUSE_STYLE
+football,Full-back,مدافع کناری,HOUSE_STYLE
+football,Wing-back,مدافع کناری هجومی,HOUSE_STYLE
+football,Defensive midfielder,هافبک دفاعی,HOUSE_STYLE
+football,Attacking midfielder,هافبک هجومی,HOUSE_STYLE
+football,Winger,وینگر,HOUSE_STYLE
+football,Striker,مهاجم نوک,HOUSE_STYLE
+football,Squad,فهرست بازیکنان,HOUSE_STYLE
+football,Unavailable players,بازیکنان غایب,HOUSE_STYLE
+football,Fitness doubt,حضور نامشخص به‌دلیل مصدومیت,HOUSE_STYLE
+football,Coach,مربی,HOUSE_STYLE
+football,Manager (head coach),سرمربی,HOUSE_STYLE
+football,Player of the match,بهترین بازیکن زمین,HOUSE_STYLE
+football,Team of the week,تیم منتخب هفته,HOUSE_STYLE
+football,Player ratings,نمره بازیکنان,HOUSE_STYLE
+football,Minutes played,دقایق بازی,HOUSE_STYLE
+football,Starts,حضور در ترکیب اصلی,HOUSE_STYLE
+football,Appearances,تعداد بازی‌ها,HOUSE_STYLE
+football,Goals per 90,گل به‌ازای هر ۹۰ دقیقه,HOUSE_STYLE
+football,Expected assists,پاس گل مورد انتظار (xA),HOUSE_STYLE
+football,Non-penalty xG,گل مورد انتظار بدون پنالتی,HOUSE_STYLE
+football,Expected goals against,گل خورده مورد انتظار (xGA),HOUSE_STYLE
+football,Shots off target,شوت خارج از چارچوب,HOUSE_STYLE
+football,Blocked shots,شوت‌های دفع‌شده توسط مدافعان,HOUSE_STYLE
+football,Big chances missed,موقعیت‌های جدی ازدست‌رفته,HOUSE_STYLE
+football,Successful dribbles,دریبل‌های موفق,HOUSE_STYLE
+football,Touches,لمس توپ,HOUSE_STYLE
+football,Touches in opposition box,لمس توپ در محوطه جریمه حریف,HOUSE_STYLE
+football,Passes completed,پاس‌های صحیح,HOUSE_STYLE
+football,Key passes,پاس‌های کلیدی,HOUSE_STYLE
+football,Crosses,ارسال‌ها,HOUSE_STYLE
+football,Long balls,پاس‌های بلند,HOUSE_STYLE
+football,Tackles won,تکل‌های موفق,HOUSE_STYLE
+football,Interceptions,قطع پاس,HOUSE_STYLE
+football,Clearances,دفع توپ,HOUSE_STYLE
+football,Duels won,دوئل‌های موفق,HOUSE_STYLE
+football,Aerial duels won,نبردهای هوایی موفق,HOUSE_STYLE
+football,Errors leading to goals,اشتباهات منجر به گل,HOUSE_STYLE
+football,Penalty saved,مهار پنالتی,HOUSE_STYLE
+football,Goal-line clearance,دفع توپ از روی خط دروازه,HOUSE_STYLE
+football,Yellow-red card,اخراج با کارت زرد دوم,HOUSE_STYLE
+football,VAR review,بررسی با VAR,HOUSE_STYLE
+football,Goal disallowed,گل مردود شد,HOUSE_STYLE
+football,Penalty awarded,پنالتی اعلام شد,HOUSE_STYLE
+football,Penalty missed,پنالتی از دست رفت,HOUSE_STYLE
+football,Match interrupted,بازی موقتاً متوقف شد,HOUSE_STYLE
+football,Awaiting kickoff,در انتظار شروع بازی,HOUSE_STYLE
+football,Result pending confirmation,در انتظار تأیید نتیجه,HOUSE_STYLE
+football,Awarded match,نتیجه انضباطی,HOUSE_STYLE
+football,Walkover,برد بدون انجام بازی,HOUSE_STYLE
+football,Penalty score,نتیجه ضربات پنالتی,HOUSE_STYLE
+football,Live text commentary,گزارش متنی زنده,HOUSE_STYLE
+football,Match recap,مرور اتفاقات بازی,HOUSE_STYLE
+football,Transfer fee,مبلغ انتقال,HOUSE_STYLE
+football,Free agent,بازیکن آزاد,HOUSE_STYLE
+football,Release clause,بند فسخ قرارداد,HOUSE_STYLE
+football,Market value,ارزش بازار,HOUSE_STYLE
+football,Contract expiry,پایان قرارداد,HOUSE_STYLE
+football,Transfer rumours,شایعات نقل‌وانتقالات,HOUSE_STYLE
+football,Press conference,نشست خبری,HOUSE_STYLE
+football,Pre-match interview,مصاحبه پیش از بازی,HOUSE_STYLE
+football,Post-match interview,مصاحبه پس از بازی,HOUSE_STYLE
+football,Follow competition,دنبال کردن مسابقات,HOUSE_STYLE
+football,Pin league,سنجاق کردن لیگ,HOUSE_STYLE
+football,Favourite leagues,لیگ‌های موردعلاقه,HOUSE_STYLE
+football,Notification before kick-off,اعلان پیش از شروع بازی,HOUSE_STYLE
+football,Goal alert,اعلان گل,HOUSE_STYLE
+football,Spoiler-free mode,حالت بدون نمایش نتیجه,HOUSE_STYLE
+football,Hide scores,مخفی کردن نتایج,HOUSE_STYLE
+football,Prediction deadline,مهلت ثبت پیش‌بینی,HOUSE_STYLE
+football,Prediction locked,مهلت تغییر پیش‌بینی به پایان رسیده است,HOUSE_STYLE
+football,Prediction points,امتیاز پیش‌بینی,HOUSE_STYLE
+football,Fantasy budget,بودجه تیم فانتزی,HOUSE_STYLE
+football,Fantasy wildcard,وایلدکارت (تغییرات ویژه تیم فانتزی),HOUSE_STYLE
+football,Fantasy captaincy,انتخاب کاپیتان,HOUSE_STYLE
+football,Substitution deadline,مهلت تغییر ترکیب,HOUSE_STYLE
+football,Starting lineup not confirmed,ترکیب اصلی هنوز تأیید نشده است,HOUSE_STYLE
+sports,Workout duration,مدت تمرین,HOUSE_STYLE
+sports,Exercise equipment,تجهیزات ورزشی,HOUSE_STYLE
+sports,Resistance band,کش تمرینی,HOUSE_STYLE
+sports,Dumbbell,دمبل,HOUSE_STYLE
+sports,Barbell,هالتر,HOUSE_STYLE
+sports,Treadmill,تردمیل,HOUSE_STYLE
+sports,Stationary bike,دوچرخه ثابت,HOUSE_STYLE
+sports,Training volume,حجم تمرین,HOUSE_STYLE
+sports,Progressive overload,افزایش تدریجی فشار تمرین,HOUSE_STYLE
+sports,Range of motion,دامنه حرکتی,HOUSE_STYLE
+sports,Working set,ست اصلی,HOUSE_STYLE
+sports,Warm-up set,ست گرم‌کردن,HOUSE_STYLE
+sports,Rest timer,تایمر استراحت,HOUSE_STYLE
+sports,Interval training,تمرین اینتروال,HOUSE_STYLE
+sports,Resting heart rate,ضربان قلب در حالت استراحت,HOUSE_STYLE
+sports,Heart-rate zone,محدوده ضربان قلب,HOUSE_STYLE
+sports,Cadence (running),تعداد گام در دقیقه,HOUSE_STYLE
+sports,Lap time,زمان هر دور,HOUSE_STYLE
+sports,Split time,زمان هر بخش,HOUSE_STYLE
+sports,Distance goal,هدف مسافت,HOUSE_STYLE
+sports,Active minutes,دقایق فعالیت,HOUSE_STYLE
+sports,Workout summary,خلاصه تمرین,HOUSE_STYLE
+sports,Sleep duration,مدت خواب,HOUSE_STYLE
+sports,Sleep quality,کیفیت خواب,HOUSE_STYLE
+sports,Sleep schedule,برنامه خواب,HOUSE_STYLE
+sports,Sleep reminder,یادآور خواب,HOUSE_STYLE
+sports,Serving size,اندازه هر وعده,HOUSE_STYLE
+sports,Food portion,مقدار غذا,HOUSE_STYLE
+sports,Daily calorie target,هدف کالری روزانه,HOUSE_STYLE
+sports,Estimated calories,کالری تخمینی,HOUSE_STYLE
+sports,Calories remaining,کالری باقی‌مانده,HOUSE_STYLE
+sports,Added sugar,قند افزوده,HOUSE_STYLE
+sports,Dietary fibre,فیبر غذایی,HOUSE_STYLE
+sports,Food database,بانک مواد غذایی,HOUSE_STYLE
+sports,Meal plan,برنامه غذایی,HOUSE_STYLE
+sports,Breakfast,صبحانه,HOUSE_STYLE
+sports,Lunch,ناهار,HOUSE_STYLE
+sports,Dinner,شام,HOUSE_STYLE
+sports,Snack,میان‌وعده,HOUSE_STYLE
+sports,Water goal,هدف مصرف آب,HOUSE_STYLE
+sports,Daily intake,میزان مصرف روزانه,HOUSE_STYLE
+sports,Weight trend,روند تغییر وزن,HOUSE_STYLE
+sports,Weight log,ثبت وزن,HOUSE_STYLE
+sports,Body fat percentage,درصد چربی بدن,HOUSE_STYLE
+sports,Lean body mass,توده بدون چربی بدن,HOUSE_STYLE
+sports,Waist circumference,دور کمر,HOUSE_STYLE
+sports,Fitness assessment,ارزیابی آمادگی جسمانی,HOUSE_STYLE
+sports,Court booking,رزرو زمین ورزشی,HOUSE_STYLE
+sports,Available session,سانس خالی,HOUSE_STYLE
+sports,Class capacity,ظرفیت کلاس,HOUSE_STYLE
+sports,Membership expiry,پایان اعتبار عضویت,HOUSE_STYLE
+sports,Coach feedback,نظر مربی,HOUSE_STYLE
+sports,Attendance tracking,ثبت حضور و غیاب,HOUSE_STYLE
+sports,Tennis game,گیم,HOUSE_STYLE
+sports,Tennis set,ست,HOUSE_STYLE
+sports,Tennis deuce,دیوس,HOUSE_STYLE
+sports,Tennis advantage,امتیاز برتری,HOUSE_STYLE
+sports,Tie-break,تای‌بریک,HOUSE_STYLE
+sports,Break point,امتیاز بریک,HOUSE_STYLE
+sports,Volleyball rotation,چرخش بازیکنان,HOUSE_STYLE
+sports,Volleyball spike,آبشار,HOUSE_STYLE
+sports,Volleyball block,دفاع روی تور,HOUSE_STYLE
+sports,Basketball turnover,لو دادن توپ,HOUSE_STYLE
+sports,Basketball free throw,پرتاب آزاد,HOUSE_STYLE
+sports,Basketball field goal percentage,درصد موفقیت پرتاب‌ها از جریان بازی,HOUSE_STYLE
+sports,Basketball overtime,وقت اضافه,HOUSE_STYLE
+sports,Race grid,ترتیب شروع مسابقه,HOUSE_STYLE
+sports,Fastest lap,سریع‌ترین دور,HOUSE_STYLE
+sports,Retired from race,انصراف از ادامه مسابقه,HOUSE_STYLE
+productivity,Inbox (tasks),ورودی کارها,HOUSE_STYLE
+productivity,Today view,کارهای امروز,HOUSE_STYLE
+productivity,Upcoming tasks,کارهای پیش‌رو,HOUSE_STYLE
+productivity,Someday list,کارهای بدون زمان مشخص,HOUSE_STYLE
+productivity,Recurring reminder,یادآور تکرارشونده,HOUSE_STYLE
+productivity,Dismiss reminder,بستن یادآوری,HOUSE_STYLE
+productivity,Event duration,مدت رویداد,HOUSE_STYLE
+productivity,Calendar sync,همگام‌سازی تقویم,HOUSE_STYLE
+productivity,Calendar subscription,اشتراک تقویم,HOUSE_STYLE
+productivity,Calendar visibility,نمایش تقویم,HOUSE_STYLE
+productivity,Time zone,منطقه زمانی,HOUSE_STYLE
+productivity,Week numbers,شماره هفته‌ها,HOUSE_STYLE
+productivity,Working hours,ساعت کاری,HOUSE_STYLE
+productivity,Business days,روزهای کاری,HOUSE_STYLE
+productivity,Public holiday,تعطیل رسمی,HOUSE_STYLE
+productivity,Anniversary,سالگرد,HOUSE_STYLE
+productivity,Countdown,روزشمار معکوس,HOUSE_STYLE
+productivity,Date difference,اختلاف دو تاریخ,HOUSE_STYLE
+productivity,Date conversion,تبدیل تاریخ,HOUSE_STYLE
+productivity,Shift schedule,برنامه شیفت‌ها,HOUSE_STYLE
+productivity,Reschedule,تغییر زمان,HOUSE_STYLE
+productivity,Postpone task,موکول کردن کار به بعد,HOUSE_STYLE
+productivity,Dependency,وابستگی کارها,HOUSE_STYLE
+productivity,Blocked task,کار متوقف به‌دلیل مانع,HOUSE_STYLE
+productivity,Milestone,نقطه عطف پروژه,HOUSE_STYLE
+productivity,Project timeline,خط زمانی پروژه,HOUSE_STYLE
+productivity,Kanban board,برد کانبان,HOUSE_STYLE
+productivity,Checklist item,مورد چک‌لیست,HOUSE_STYLE
+productivity,Check all,علامت‌زدن همه موارد,HOUSE_STYLE
+productivity,Uncheck all,برداشتن علامت همه موارد,HOUSE_STYLE
+productivity,Archive note,بایگانی یادداشت,HOUSE_STYLE
+productivity,Note revision,نسخه یادداشت,HOUSE_STYLE
+productivity,Undo last edit,بازگرداندن آخرین تغییر,HOUSE_STYLE
+productivity,Search in notes,جست‌وجو در یادداشت‌ها,HOUSE_STYLE
+productivity,Tag (organizing),برچسب,HOUSE_STYLE
+productivity,Group by date,گروه‌بندی بر اساس تاریخ,HOUSE_STYLE
+productivity,Sort by priority,مرتب‌سازی بر اساس اولویت,HOUSE_STYLE
+productivity,Focus mode,حالت تمرکز,HOUSE_STYLE
+productivity,Focus duration,مدت تمرکز,HOUSE_STYLE
+productivity,Pause timer,توقف موقت تایمر,HOUSE_STYLE
+productivity,Resume timer,ادامه تایمر,HOUSE_STYLE
+productivity,Reset timer,بازنشانی تایمر,HOUSE_STYLE
+productivity,Timer finished,زمان به پایان رسید,HOUSE_STYLE
+productivity,Distraction log,ثبت عوامل حواس‌پرتی,HOUSE_STYLE
+productivity,Weekly review,مرور هفتگی,HOUSE_STYLE
+productivity,Habit frequency,دفعات انجام عادت,HOUSE_STYLE
+productivity,Habit completion rate,درصد پایبندی به عادت,HOUSE_STYLE
+productivity,Missed habit,عادت انجام‌نشده,HOUSE_STYLE
+productivity,Skip today,رد کردن امروز,HOUSE_STYLE
+productivity,Make-up session,جلسه جبرانی,HOUSE_STYLE
+productivity,Goal progress,پیشرفت به‌سوی هدف,HOUSE_STYLE
+productivity,Reading list,فهرست مطالعه,HOUSE_STYLE
+productivity,Reading progress,پیشرفت مطالعه,HOUSE_STYLE
+productivity,Study deck,دسته فلش‌کارت,HOUSE_STYLE
+productivity,Review due,آماده مرور,HOUSE_STYLE
+productivity,Known cards,کارت‌های یادگرفته‌شده,HOUSE_STYLE
+productivity,Practice quiz,آزمون تمرینی,HOUSE_STYLE
+productivity,Mock exam,آزمون آزمایشی,HOUSE_STYLE
+productivity,Answer explanation,توضیح پاسخ,HOUSE_STYLE
+productivity,Course outline,سرفصل‌های دوره,HOUSE_STYLE
+productivity,Lesson progress,پیشرفت در درس,HOUSE_STYLE
+productivity,Certificate of completion,گواهی پایان دوره,HOUSE_STYLE
+productivity,Class roster,فهرست دانش‌آموزان,HOUSE_STYLE
+productivity,Grade average,معدل,HOUSE_STYLE
+productivity,Exam countdown,روزشمار تا آزمون,HOUSE_STYLE
+tools,Quick scan,اسکن سریع,HOUSE_STYLE
+tools,Deep scan,اسکن عمیق,HOUSE_STYLE
+tools,Scan results,نتایج اسکن,HOUSE_STYLE
+tools,Scan progress,پیشرفت اسکن,HOUSE_STYLE
+tools,Recovery destination,محل ذخیره فایل‌های بازیابی‌شده,HOUSE_STYLE
+tools,Recover selected files,بازیابی فایل‌های انتخاب‌شده,HOUSE_STYLE
+tools,Recovery failed,بازیابی انجام نشد,HOUSE_STYLE
+tools,Duplicate files,فایل‌های تکراری,HOUSE_STYLE
+tools,Large files,فایل‌های حجیم,HOUSE_STYLE
+tools,Temporary files,فایل‌های موقت,HOUSE_STYLE
+tools,Cache,حافظه پنهان,HOUSE_STYLE
+tools,Clear cache,پاک کردن حافظه پنهان,HOUSE_STYLE
+tools,Clear app data,پاک کردن داده‌های برنامه,HOUSE_STYLE
+tools,Factory reset,بازنشانی به تنظیمات کارخانه,HOUSE_STYLE
+tools,Recently deleted,حذف‌شده‌های اخیر,HOUSE_STYLE
+tools,Trash,سطل زباله,HOUSE_STYLE
+tools,Restore from trash,بازیابی از سطل زباله,HOUSE_STYLE
+tools,Empty trash,خالی کردن سطل زباله,HOUSE_STYLE
+tools,File extension,پسوند فایل,HOUSE_STYLE
+tools,File path,مسیر فایل,HOUSE_STYLE
+tools,Hidden files,فایل‌های مخفی,HOUSE_STYLE
+tools,Show file extensions,نمایش پسوند فایل‌ها,HOUSE_STYLE
+tools,File modified date,تاریخ آخرین تغییر فایل,HOUSE_STYLE
+tools,Name conflict,تداخل نام فایل,HOUSE_STYLE
+tools,Replace existing file,جایگزینی فایل موجود,HOUSE_STYLE
+tools,Keep both files,نگه‌داشتن هر دو فایل,HOUSE_STYLE
+tools,Skip duplicate,رد کردن فایل تکراری,HOUSE_STYLE
+tools,Transfer queue,صف انتقال,HOUSE_STYLE
+tools,Transfer interrupted,انتقال قطع شد,HOUSE_STYLE
+tools,Resume transfer,ادامه انتقال,HOUSE_STYLE
+tools,Local network,شبکه محلی,HOUSE_STYLE
+tools,Pair devices,جفت‌کردن دستگاه‌ها,HOUSE_STYLE
+tools,Connection code,کد اتصال,HOUSE_STYLE
+tools,Trusted device,دستگاه مورداعتماد,HOUSE_STYLE
+tools,Disconnect device,قطع اتصال دستگاه,HOUSE_STYLE
+tools,Remote control,کنترل از راه دور,HOUSE_STYLE
+tools,Read-only mode,حالت فقط برای مشاهده,HOUSE_STYLE
+tools,Page range,محدوده صفحات,HOUSE_STYLE
+tools,Reorder pages,تغییر ترتیب صفحات,HOUSE_STYLE
+tools,Rotate page,چرخاندن صفحه,HOUSE_STYLE
+tools,Crop page,برش صفحه,HOUSE_STYLE
+tools,Extract pages,جدا کردن صفحات,HOUSE_STYLE
+tools,Password-protected PDF,PDF دارای رمز عبور,HOUSE_STYLE
+tools,Unlock PDF,باز کردن قفل PDF,HOUSE_STYLE
+tools,Watermark,واترمارک,HOUSE_STYLE
+tools,Document quality,کیفیت سند,HOUSE_STYLE
+tools,Recognition language,زبان تشخیص متن,HOUSE_STYLE
+tools,OCR confidence,میزان اطمینان تشخیص متن,HOUSE_STYLE
+tools,Correct recognized text,اصلاح متن تشخیص‌داده‌شده,HOUSE_STYLE
+tools,Transcribe audio,تبدیل فایل صوتی به متن,HOUSE_STYLE
+tools,Speaker labels,برچسب گویندگان,HOUSE_STYLE
+tools,Transcription language,زبان تبدیل گفتار به متن,HOUSE_STYLE
+tools,Noise reduction,کاهش نویز,HOUSE_STYLE
+tools,Audio bitrate,نرخ بیت صدا,HOUSE_STYLE
+tools,Sample rate,نرخ نمونه‌برداری,HOUSE_STYLE
+tools,Audio format,فرمت فایل صوتی,HOUSE_STYLE
+tools,Trim audio,برش صدا,HOUSE_STYLE
+tools,Recording quality,کیفیت ضبط,HOUSE_STYLE
+tools,Record system audio,ضبط صدای سیستم,HOUSE_STYLE
+tools,Microphone audio,صدای میکروفون,HOUSE_STYLE
+tools,Screen capture resolution,وضوح ضبط صفحه,HOUSE_STYLE
+tools,Frame rate,نرخ فریم,HOUSE_STYLE
+tools,Export quality,کیفیت خروجی,HOUSE_STYLE
+tools,Scientific mode,حالت علمی,HOUSE_STYLE
+tools,Programmer mode,حالت برنامه‌نویسی,HOUSE_STYLE
+tools,Calculation history,تاریخچه محاسبات,HOUSE_STYLE
+tools,Memory recall,فراخوانی عدد از حافظه,HOUSE_STYLE
+tools,Clear memory,پاک کردن حافظه ماشین‌حساب,HOUSE_STYLE
+tools,Trigonometric functions,توابع مثلثاتی,HOUSE_STYLE
+tools,Bitwise operators,عملگرهای بیتی,HOUSE_STYLE
+tools,Base conversion,تبدیل مبنای عددی,HOUSE_STYLE
+tools,Binary,مبنای دو,HOUSE_STYLE
+tools,Hexadecimal,مبنای شانزده,HOUSE_STYLE
+tools,Rounding,گرد کردن,HOUSE_STYLE
+tools,Decimal precision,تعداد رقم اعشار,HOUSE_STYLE
+tools,Exchange rate,نرخ تبدیل ارز,HOUSE_STYLE
+tools,Measurement unit,واحد اندازه‌گیری,HOUSE_STYLE
+tools,Source unit,واحد مبدأ,HOUSE_STYLE
+tools,Target unit,واحد مقصد,HOUSE_STYLE
+tools,Copy converted value,کپی مقدار تبدیل‌شده,HOUSE_STYLE
+tools,Password length,طول رمز عبور,HOUSE_STYLE
+tools,Include symbols,استفاده از نمادها,HOUSE_STYLE
+tools,Biometric lock,قفل بیومتریک,HOUSE_STYLE
+tools,Auto-lock,قفل خودکار,HOUSE_STYLE
+tools,Clipboard history,تاریخچه حافظه موقت,HOUSE_STYLE
+tools,Clear clipboard,پاک کردن حافظه موقت,HOUSE_STYLE
+general-ui,Cancel pending operation,لغو,HOUSE_STYLE
+general-ui,Decline participation,انصراف,HOUSE_STYLE
+general-ui,Discard edits and leave,خروج بدون ذخیره,HOUSE_STYLE
+general-ui,Close dialog,بستن,HOUSE_STYLE
+general-ui,Back navigation,بازگشت,HOUSE_STYLE
+general-ui,Dismiss banner,بستن پیام,HOUSE_STYLE
+general-ui,Remove filter,حذف فیلتر,HOUSE_STYLE
+general-ui,Delete permanently,حذف دائمی,HOUSE_STYLE
+general-ui,Save as draft,ذخیره پیش‌نویس,HOUSE_STYLE
+general-ui,Continue editing,ادامه ویرایش,HOUSE_STYLE
+general-ui,Apply changes,اعمال تغییرات,HOUSE_STYLE
+general-ui,Clear input,پاک کردن متن,HOUSE_STYLE
+general-ui,Reset to defaults,بازنشانی به تنظیمات پیش‌فرض,HOUSE_STYLE
+general-ui,Undo removal,بازگرداندن مورد حذف‌شده,HOUSE_STYLE
+general-ui,Redo last change,انجام دوباره آخرین تغییر,HOUSE_STYLE
+general-ui,Restore purchase,بازیابی خرید,HOUSE_STYLE
+general-ui,Already registered,قبلاً ثبت شده است,HOUSE_STYLE
+general-ui,Session expired,برای ادامه دوباره وارد حساب شوید,HOUSE_STYLE
+general-ui,Invalid code,کد واردشده معتبر نیست,HOUSE_STYLE
+general-ui,Expired code,اعتبار کد به پایان رسیده است,HOUSE_STYLE
+general-ui,Code already used,این کد قبلاً استفاده شده است,HOUSE_STYLE
+general-ui,Resend verification code,ارسال دوباره کد تأیید,HOUSE_STYLE
+general-ui,Account temporarily locked,حساب موقتاً قفل شده است,HOUSE_STYLE
+general-ui,Switch account,تغییر حساب کاربری,HOUSE_STYLE
+general-ui,Sign out from all devices,خروج از حساب در همه دستگاه‌ها,HOUSE_STYLE
+general-ui,Remove saved payment method,حذف روش پرداخت ذخیره‌شده,HOUSE_STYLE
+general-ui,Manage devices,مدیریت دستگاه‌ها,HOUSE_STYLE
+general-ui,Revoke access,لغو دسترسی,HOUSE_STYLE
+general-ui,Grant access,اعطای دسترسی,HOUSE_STYLE
+general-ui,Read permission,مجوز مشاهده,HOUSE_STYLE
+general-ui,Edit permission,مجوز ویرایش,HOUSE_STYLE
+general-ui,Share via link,اشتراک‌گذاری از طریق لینک,HOUSE_STYLE
+general-ui,Anyone with the link,هر کسی که لینک را دارد,HOUSE_STYLE
+general-ui,Link expiration,پایان اعتبار لینک,HOUSE_STYLE
+general-ui,Copy to clipboard,کپی در حافظه موقت,HOUSE_STYLE
+general-ui,Copied,کپی شد,HOUSE_STYLE
+general-ui,Download in progress,در حال دانلود,HOUSE_STYLE
+general-ui,Download paused,دانلود موقتاً متوقف شد,HOUSE_STYLE
+general-ui,Queued for upload,در صف بارگذاری,HOUSE_STYLE
+general-ui,Upload interrupted,بارگذاری قطع شد,HOUSE_STYLE
+general-ui,Upload complete,بارگذاری انجام شد,HOUSE_STYLE
+general-ui,Network unavailable,شبکه در دسترس نیست,HOUSE_STYLE
+general-ui,Connection timeout,زمان انتظار برای اتصال به پایان رسید,HOUSE_STYLE
+general-ui,Unexpected error,خطای غیرمنتظره,HOUSE_STYLE
+general-ui,Try again later,بعداً دوباره تلاش کنید,HOUSE_STYLE
+general-ui,Service maintenance,سرویس در حال تعمیر و نگهداری است,HOUSE_STYLE
+general-ui,Mandatory update,به‌روزرسانی الزامی,HOUSE_STYLE
+general-ui,Optional update,به‌روزرسانی اختیاری,HOUSE_STYLE
+general-ui,Update later,بعداً به‌روزرسانی می‌کنم,HOUSE_STYLE
+general-ui,Feature unavailable,این قابلیت در دسترس نیست,HOUSE_STYLE
+general-ui,Coming soon,به‌زودی,HOUSE_STYLE
+general-ui,No search results,نتیجه‌ای پیدا نشد,HOUSE_STYLE
+general-ui,Clear all filters,پاک کردن همه فیلترها,HOUSE_STYLE
+general-ui,Search within results,جست‌وجو در نتایج,HOUSE_STYLE
+general-ui,Show more,نمایش بیشتر,HOUSE_STYLE
+general-ui,Show less,نمایش کمتر,HOUSE_STYLE
+general-ui,Load more results,نمایش نتایج بیشتر,HOUSE_STYLE
+general-ui,Page size,تعداد موارد در هر صفحه,HOUSE_STYLE
+general-ui,First page,صفحه اول,HOUSE_STYLE
+general-ui,Last page,صفحه آخر,HOUSE_STYLE
+general-ui,Ascending order,ترتیب صعودی,HOUSE_STYLE
+general-ui,Descending order,ترتیب نزولی,HOUSE_STYLE
+general-ui,Newest first,جدیدترین‌ها,HOUSE_STYLE
+general-ui,Oldest first,قدیمی‌ترین‌ها,HOUSE_STYLE
+general-ui,Most popular,محبوب‌ترین‌ها,HOUSE_STYLE
+general-ui,Most relevant,مرتبط‌ترین‌ها,HOUSE_STYLE
+general-ui,Recently viewed,آخرین بازدیدها,HOUSE_STYLE
+general-ui,Recently used,موارد اخیراً استفاده‌شده,HOUSE_STYLE
+general-ui,Select none,لغو انتخاب همه,HOUSE_STYLE
+general-ui,Selected items,موارد انتخاب‌شده,HOUSE_STYLE
+general-ui,Bulk edit,ویرایش گروهی,HOUSE_STYLE
+general-ui,Bulk delete,حذف گروهی,HOUSE_STYLE
+general-ui,Screen reader,صفحه‌خوان,HOUSE_STYLE
+general-ui,Text size,اندازه متن,HOUSE_STYLE
+general-ui,Reduce motion,کاهش حرکت‌های تصویری,HOUSE_STYLE
+general-ui,High contrast,کنتراست بالا,HOUSE_STYLE
+general-ui,System theme,ظاهر مطابق تنظیمات دستگاه,HOUSE_STYLE
+general-ui,Follow device language,استفاده از زبان دستگاه,HOUSE_STYLE
+general-ui,Feedback submitted,بازخورد ثبت شد,HOUSE_STYLE
+general-ui,Report an issue,گزارش مشکل,HOUSE_STYLE
+general-ui,Contact support,تماس با پشتیبانی,HOUSE_STYLE
+general-ui,Support ticket,درخواست پشتیبانی,HOUSE_STYLE
+general-ui,Case closed,درخواست بسته شد,HOUSE_STYLE
+general-ui,Reopen request,بازگشایی درخواست,HOUSE_STYLE
+general-ui,Terms acceptance,پذیرش شرایط استفاده,HOUSE_STYLE
+general-ui,Privacy preferences,تنظیمات حریم خصوصی,HOUSE_STYLE
+general-ui,Opt out of marketing emails,لغو دریافت ایمیل‌های تبلیغاتی,HOUSE_STYLE
+general-ui,Export personal data,دریافت نسخه‌ای از اطلاعات شخصی,HOUSE_STYLE
+general-ui,Delete account permanently,حذف دائمی حساب کاربری,HOUSE_STYLE
+commerce,Product comparison,مقایسه محصولات,HOUSE_STYLE
+commerce,Seller rating,امتیاز فروشنده,HOUSE_STYLE
+commerce,Stock notification,اطلاع‌رسانی موجودی,HOUSE_STYLE
+commerce,Notify me when available,موجود شد، خبرم کنید,HOUSE_STYLE
+commerce,Estimated delivery date,تاریخ تقریبی تحویل,HOUSE_STYLE
+commerce,Shipping method,روش ارسال,HOUSE_STYLE
+commerce,Pickup point,محل دریافت سفارش,HOUSE_STYLE
+commerce,Delivery time slot,بازه زمانی تحویل,HOUSE_STYLE
+commerce,Billing address,آدرس صورت‌حساب,HOUSE_STYLE
+commerce,Default shipping address,آدرس پیش‌فرض ارسال,HOUSE_STYLE
+commerce,Order placed,سفارش ثبت شد,HOUSE_STYLE
+commerce,Order confirmed,سفارش تأیید شد,HOUSE_STYLE
+commerce,Ready for dispatch,آماده ارسال,HOUSE_STYLE
+commerce,Partially shipped,بخشی از سفارش ارسال شد,HOUSE_STYLE
+commerce,Delivery unsuccessful,تحویل سفارش انجام نشد,HOUSE_STYLE
+commerce,Returned to sender,به فرستنده بازگردانده شد,HOUSE_STYLE
+commerce,Order cancellation request,درخواست لغو سفارش,HOUSE_STYLE
+commerce,Return eligibility,شرایط مرجوعی,HOUSE_STYLE
+commerce,Return reason,دلیل مرجوعی,HOUSE_STYLE
+commerce,Refund pending,در انتظار بازپرداخت,HOUSE_STYLE
+commerce,Partial refund,بازپرداخت بخشی از مبلغ,HOUSE_STYLE
+commerce,Payment authorization,مجوز پرداخت,HOUSE_STYLE
+commerce,Pending bank confirmation,در انتظار تأیید بانک,HOUSE_STYLE
+commerce,Amount deducted,مبلغ کسرشده,HOUSE_STYLE
+commerce,Payment reversal,برگشت وجه تراکنش,HOUSE_STYLE
+commerce,Duplicate payment,پرداخت تکراری,HOUSE_STYLE
+commerce,Payment receipt,رسید پرداخت,HOUSE_STYLE
+commerce,Download invoice,دانلود فاکتور,HOUSE_STYLE
+commerce,Tax invoice,صورتحساب مالیاتی,HOUSE_STYLE
+commerce,Outstanding balance,مانده بدهی,HOUSE_STYLE
+commerce,Accounts receivable,حساب‌های دریافتنی,HOUSE_STYLE
+commerce,Accounts payable,حساب‌های پرداختنی,HOUSE_STYLE
+commerce,Opening balance,مانده ابتدای دوره,HOUSE_STYLE
+commerce,Closing balance,مانده پایان دوره,HOUSE_STYLE
+commerce,General ledger,دفتر کل,HOUSE_STYLE
+commerce,Journal entry,ثبت سند حسابداری,HOUSE_STYLE
+commerce,Reconciliation,مغایرت‌گیری,HOUSE_STYLE
+commerce,Cash flow,جریان نقدی,HOUSE_STYLE
+commerce,Profit and loss,سود و زیان,HOUSE_STYLE
+commerce,Cost of goods sold,بهای تمام‌شده کالای فروش‌رفته,HOUSE_STYLE
+commerce,Inventory count,انبارگردانی,HOUSE_STYLE
+commerce,Stock adjustment,اصلاح موجودی انبار,HOUSE_STYLE
+commerce,Stock entry,ورود کالا به انبار,HOUSE_STYLE
+commerce,Stock withdrawal,خروج کالا از انبار,HOUSE_STYLE
+commerce,Reorder level,نقطه سفارش مجدد,HOUSE_STYLE
+commerce,Purchase order,سفارش خرید,HOUSE_STYLE
+commerce,Sales order,سفارش فروش,HOUSE_STYLE
+commerce,Quotation,پیش‌فاکتور,HOUSE_STYLE
+commerce,Opportunity (CRM),فرصت فروش,HOUSE_STYLE
+commerce,Sales pipeline,مراحل فروش,HOUSE_STYLE
+commerce,Follow-up date,تاریخ پیگیری,HOUSE_STYLE
+commerce,Customer record,پرونده مشتری,HOUSE_STYLE
+commerce,Recurring invoice,فاکتور دوره‌ای,HOUSE_STYLE
+commerce,Subscription renewal,تمدید اشتراک,HOUSE_STYLE
+commerce,Cancel auto-renewal,لغو تمدید خودکار,HOUSE_STYLE
+commerce,Remaining credits,اعتبار باقی‌مانده,HOUSE_STYLE
+commerce,Plan downgrade,تغییر به پلن پایین‌تر,HOUSE_STYLE
+commerce,Prorated charge,هزینه متناسب با مدت استفاده,HOUSE_STYLE
+commerce,Billing history,سوابق پرداخت,HOUSE_STYLE
+commerce,Free trial ends,پایان دوره آزمایشی,HOUSE_STYLE
+digital,Model selection,انتخاب مدل,HOUSE_STYLE
+digital,Prompt suggestions,پیشنهادهای پرامپت,HOUSE_STYLE
+digital,Context window,پنجره زمینه,HOUSE_STYLE
+digital,Conversation context,زمینه گفتگو,HOUSE_STYLE
+digital,New conversation,گفتگوی جدید,HOUSE_STYLE
+digital,Rename conversation,تغییر نام گفتگو,HOUSE_STYLE
+digital,Temporary chat,گفتگوی موقت,HOUSE_STYLE
+digital,Regenerate answer,تولید دوباره پاسخ,HOUSE_STYLE
+digital,Continue generation,ادامه تولید پاسخ,HOUSE_STYLE
+digital,Stop generation,توقف تولید,HOUSE_STYLE
+digital,Output length,طول خروجی,HOUSE_STYLE
+digital,Usage quota,سهمیه استفاده,HOUSE_STYLE
+digital,Rate limit exceeded,تعداد درخواست‌ها بیش از حد مجاز است,HOUSE_STYLE
+digital,Model overloaded,ظرفیت مدل موقتاً تکمیل شده است,HOUSE_STYLE
+digital,Tool execution,اجرای ابزار,HOUSE_STYLE
+digital,Source citation,ارجاع به منبع,HOUSE_STYLE
+digital,Generated content,محتوای تولیدشده,HOUSE_STYLE
+digital,Draft response,پیش‌نویس پاسخ,HOUSE_STYLE
+digital,Conversation export,دریافت خروجی گفتگو,HOUSE_STYLE
+digital,Workflow run,اجرای گردش کار,HOUSE_STYLE
+digital,Workflow trigger,رویداد آغازگر گردش کار,HOUSE_STYLE
+digital,Scheduled run,اجرای زمان‌بندی‌شده,HOUSE_STYLE
+digital,Run history,تاریخچه اجراها,HOUSE_STYLE
+digital,Execution failed,اجرا ناموفق بود,HOUSE_STYLE
+digital,Retry failed step,اجرای دوباره مرحله ناموفق,HOUSE_STYLE
+digital,API endpoint,نقطه پایانی API,HOUSE_STYLE
+digital,Request body,بدنه درخواست,HOUSE_STYLE
+digital,Response payload,داده پاسخ,HOUSE_STYLE
+digital,Authentication token,توکن احراز هویت,HOUSE_STYLE
+digital,Secret key,کلید محرمانه,HOUSE_STYLE
+digital,Rotate API key,تعویض کلید API,HOUSE_STYLE
+digital,Revoke API key,لغو اعتبار کلید API,HOUSE_STYLE
+digital,Webhook delivery,ارسال وب‌هوک,HOUSE_STYLE
+digital,Delivery attempt,تلاش برای ارسال,HOUSE_STYLE
+digital,Integration disconnected,اتصال یکپارچه‌سازی قطع شد,HOUSE_STYLE
+digital,Reconnect integration,اتصال دوباره سرویس,HOUSE_STYLE
+digital,Workspace owner,مالک فضای کاری,HOUSE_STYLE
+digital,Transfer ownership,انتقال مالکیت,HOUSE_STYLE
+digital,Invite link,لینک دعوت,HOUSE_STYLE
+digital,Invitation pending,دعوت در انتظار پاسخ,HOUSE_STYLE
+digital,Seat limit,سقف تعداد اعضای مجاز,HOUSE_STYLE
+digital,Custom permissions,مجوزهای سفارشی,HOUSE_STYLE
+digital,Audit trail,سوابق قابل‌ردیابی فعالیت‌ها,HOUSE_STYLE
+digital,Version conflict,تداخل نسخه‌ها,HOUSE_STYLE
+digital,Resolve conflict,رفع تداخل,HOUSE_STYLE
+digital,Autosave,ذخیره خودکار,HOUSE_STYLE
+digital,Last synced,آخرین همگام‌سازی,HOUSE_STYLE
+digital,Sync conflict,تداخل همگام‌سازی,HOUSE_STYLE
+digital,Publish changes,انتشار تغییرات,HOUSE_STYLE
+digital,Unpublish,خارج کردن از حالت انتشار,HOUSE_STYLE
+digital,Scheduled post,پست زمان‌بندی‌شده,HOUSE_STYLE
+digital,Draft post,پیش‌نویس پست,HOUSE_STYLE
+digital,Post reach,تعداد حساب‌های مشاهده‌کننده,HOUSE_STYLE
+digital,Impressions,تعداد نمایش‌ها,HOUSE_STYLE
+digital,Engagement rate,نرخ تعامل,HOUSE_STYLE
+digital,Unique visitors,بازدیدکنندگان یکتا,HOUSE_STYLE
+digital,Conversion rate,نرخ تبدیل,HOUSE_STYLE
+digital,Click-through rate,نرخ کلیک,HOUSE_STYLE
+digital,Watch time,مدت تماشا,HOUSE_STYLE
+digital,Playback position,موقعیت فعلی پخش,HOUSE_STYLE
+digital,Autoplay,پخش خودکار,HOUSE_STYLE
+digital,Picture-in-picture,تصویر در تصویر,HOUSE_STYLE
+digital,Audio track,ترک صوتی,HOUSE_STYLE
+digital,Subtitle language,زبان زیرنویس,HOUSE_STYLE
+digital,Content unavailable,این محتوا در دسترس نیست,HOUSE_STYLE
+digital,Report content,گزارش محتوا,HOUSE_STYLE
+digital,Appeal moderation decision,اعتراض به تصمیم بررسی محتوا,HOUSE_STYLE
+digital,Restrict account,محدود کردن حساب,HOUSE_STYLE
+digital,Mute conversation,بی‌صدا کردن گفتگو,HOUSE_STYLE
+digital,Unread messages,پیام‌های خوانده‌نشده,HOUSE_STYLE
+digital,Mark as unread,علامت‌گذاری به‌عنوان خوانده‌نشده,HOUSE_STYLE
+digital,Message delivery failed,پیام ارسال نشد,HOUSE_STYLE
+digital,Edit sent message,ویرایش پیام ارسال‌شده,HOUSE_STYLE
+digital,Delete for everyone,حذف برای همه,HOUSE_STYLE
+digital,Delete for me,حذف برای من,HOUSE_STYLE
+digital,Disappearing messages,پیام‌های ناپدیدشونده,HOUSE_STYLE
+digital,End-to-end encryption,رمزگذاری سرتاسری,HOUSE_STYLE
+health-education-local-services,Book an appointment,رزرو نوبت,HOUSE_STYLE
+health-education-local-services,Available appointments,نوبت‌های خالی,HOUSE_STYLE
+health-education-local-services,Reschedule appointment,تغییر زمان نوبت,HOUSE_STYLE
+health-education-local-services,Cancel appointment,لغو نوبت,HOUSE_STYLE
+health-education-local-services,Appointment confirmed,نوبت تأیید شد,HOUSE_STYLE
+health-education-local-services,Waiting list,فهرست انتظار,HOUSE_STYLE
+health-education-local-services,Medical record,پرونده پزشکی,HOUSE_STYLE
+health-education-local-services,Test result,نتیجه آزمایش,HOUSE_STYLE
+health-education-local-services,Prescription,نسخه پزشک,HOUSE_STYLE
+health-education-local-services,Medication reminder,یادآور مصرف دارو,HOUSE_STYLE
+health-education-local-services,Dose taken,دارو مصرف شد,HOUSE_STYLE
+health-education-local-services,Missed dose,نوبت مصرف ازدست‌رفته,HOUSE_STYLE
+health-education-local-services,Measurement log,ثبت اندازه‌گیری‌ها,HOUSE_STYLE
+health-education-local-services,Health data permission,مجوز دسترسی به داده‌های سلامت,HOUSE_STYLE
+health-education-local-services,Insurance coverage,پوشش بیمه,HOUSE_STYLE
+health-education-local-services,Claim status,وضعیت درخواست خسارت,HOUSE_STYLE
+health-education-local-services,Provider directory,فهرست ارائه‌دهندگان خدمات,HOUSE_STYLE
+health-education-local-services,Service area,محدوده ارائه خدمات,HOUSE_STYLE
+health-education-local-services,Service fee,هزینه خدمات,HOUSE_STYLE
+health-education-local-services,Estimate request,درخواست برآورد هزینه,HOUSE_STYLE
+health-education-local-services,Technician arrival,رسیدن سرویس‌کار,HOUSE_STYLE
+health-education-local-services,Appointment window,بازه زمانی مراجعه,HOUSE_STYLE
+health-education-local-services,Service completed,خدمات انجام شد,HOUSE_STYLE
+health-education-local-services,Property listing,آگهی ملک,HOUSE_STYLE
+health-education-local-services,Rent,اجاره,HOUSE_STYLE
+health-education-local-services,Deposit (rental),ودیعه,HOUSE_STYLE
+health-education-local-services,Property size,متراژ ملک,HOUSE_STYLE
+health-education-local-services,Floor number,شماره طبقه,HOUSE_STYLE
+health-education-local-services,Listing expiry,پایان اعتبار آگهی,HOUSE_STYLE
+health-education-local-services,Publish listing,انتشار آگهی,HOUSE_STYLE
+health-education-local-services,Renew listing,تمدید آگهی,HOUSE_STYLE
+health-education-local-services,Report listing,گزارش آگهی,HOUSE_STYLE
+health-education-local-services,Contact seller,تماس با فروشنده,HOUSE_STYLE
+health-education-local-services,Applicant,متقاضی,HOUSE_STYLE
+health-education-local-services,Job alert,اعلان فرصت شغلی,HOUSE_STYLE
+health-education-local-services,Application deadline,مهلت ارسال درخواست,HOUSE_STYLE
+health-education-local-services,Interview scheduled,زمان مصاحبه تعیین شد,HOUSE_STYLE
+health-education-local-services,Application rejected,درخواست پذیرفته نشد,HOUSE_STYLE
+health-education-local-services,Enrollment,ثبت‌نام دوره,HOUSE_STYLE
+health-education-local-services,Course capacity,ظرفیت دوره,HOUSE_STYLE
+health-education-local-services,Learning objectives,اهداف یادگیری,HOUSE_STYLE
+health-education-local-services,Assignment due,مهلت تحویل تکلیف,HOUSE_STYLE
+health-education-local-services,Submission received,تکلیف دریافت شد,HOUSE_STYLE
+health-education-local-services,Grade published,نمره اعلام شد,HOUSE_STYLE
+health-education-local-services,Download certificate,دانلود گواهی,HOUSE_STYLE

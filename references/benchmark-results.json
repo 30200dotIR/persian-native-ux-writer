@@ -1,0 +1,16 @@
+{
+  "benchmark_environment": "Current container, Python subprocess wall-clock, single run; synthetic workloads, not Claude latency",
+  "lookup": {
+    "queries": 10,
+    "v6_seconds": 10.9556,
+    "v7_seconds": 1.188,
+    "speedup": 9.22
+  },
+  "audit": {
+    "excluded_dependency_files": 100,
+    "eligible_files": 1,
+    "v6_seconds": 1.0513,
+    "v7_seconds": 1.0085,
+    "speedup": 1.04
+  }
+}

@@ -1,0 +1,198 @@
+﻿id,domain,context,source,preferred_example,evaluation_note
+FA-001,general-ui,Dismiss a confirmation without performing action,Cancel,انصراف,Not کنار کشیدن; dialog dismissal.
+FA-002,general-ui,Cancel an upload currently running,Cancel,لغو,Not انصراف from a membership.
+FA-003,general-ui,Leave editor; unsaved edits lost,Discard,خروج بدون ذخیره,Do not imply deleting saved document.
+FA-004,general-ui,Button closes a modal only,Close,بستن,Not خروج از حساب.
+FA-005,general-ui,"Remove an item from a saved list, underlying record remains",Remove,حذف از فهرست,No permanent deletion claim.
+FA-006,general-ui,Form creates a database record,Submit,ثبت,Transmission is not the focus.
+FA-007,general-ui,Chat send action,Submit,ارسال,Message transmission.
+FA-008,general-ui,"Reset search text, not settings",Clear,پاک کردن جست‌وجو,Do not reset defaults.
+FA-009,general-ui,Coupon redemption button,Apply,اعمال کد تخفیف,Context-specific.
+FA-010,general-ui,Generic success after preferences persisted,Your settings have been successfully updated.,تنظیمات ذخیره شد.,Avoid bureaucratic wording.
+FA-011,general-ui,No search matches after filter applied,Nothing matches your filters.,نتیجه‌ای با این فیلترها پیدا نشد.,Do not imply empty database.
+FA-012,general-ui,Failure reason unknown,We couldn't complete your request.,درخواست انجام نشد.,Do not invent reason.
+FA-013,general-ui,Friendly onboarding complete,You're all set!,همه‌چیز آماده است.,No literal set.
+FA-014,general-ui,Reopen interrupted tutorial,Pick up where you left off,ادامه از همان‌جا,Natural idiom.
+FA-015,general-ui,The displayed total is dynamic,You have {count} new messages.,{count} پیام جدید دارید.,Preserve placeholder; singular count noun.
+FA-016,general-ui,HTML in translation; policy refers to privacy,Read <b>the policy</b>.,<b>سیاست حریم خصوصی</b> را بخوانید.,Only when policy refers to privacy; preserve tags.
+FA-017,football,Match not yet started,Scheduled,برنامه‌ریزی‌شده,Not live.
+FA-018,football,Ongoing match status,Live,در حال برگزاری,Not پخش زنده unless broadcast.
+FA-019,football,Video stream badge,Live,پخش زنده,Not match state alone.
+FA-020,football,90+5 minutes,Stoppage time,وقت‌های تلف‌شده,Not extra time.
+FA-021,football,After tied knockout regulation time,Extra time,وقت اضافه,Not stoppage time.
+FA-022,football,Match date moved,Postponed,به تعویق افتاده,Not cancelled.
+FA-023,football,Provider confirms match called off,Cancelled,لغوشده,Not postponed.
+FA-024,football,Goalkeeper recorded a save,Save,مهار,Not ذخیره.
+FA-025,football,Team metric: possession,Possession,مالکیت توپ,Exact metric.
+FA-026,football,Shot statistic only on target,Shots on target,شوت در چارچوب,Not all shots.
+FA-027,football,Named variable from match data,{player} is in the starting XI.,{player} در ترکیب اصلی است.,Keep player token.
+FA-028,football,Comparison of last meetings,Head to head,دیدارهای رودررو,Natural sports terminology.
+FA-029,football,Prediction locked after deadline,Predictions are closed.,مهلت ثبت پیش‌بینی به پایان رسیده است.,No gambling promises.
+FA-030,football,No data from provider,Lineups not available yet,ترکیب تیم‌ها هنوز در دسترس نیست.,Do not infer that the teams have not announced lineups.
+FA-031,sports,One set of resistance training,Set,ست,Not مجموعه.
+FA-032,sports,Exercise movement label,Exercise,حرکت,Not session.
+FA-033,sports,Complete training session,Workout,تمرین,Distinguish movement.
+FA-034,sports,Calories from photo estimation,Estimated calories: {kcal} kcal,کالری تخمینی: {kcal} کیلوکالری,"Preserve estimate, unit, variable."
+FA-035,sports,Duration between sets,Rest,استراحت,Not rest of amount.
+FA-036,productivity,Consumer planner,Add a task,افزودن کار,Avoid unnecessary تسک for this audience.
+FA-037,productivity,Reminder action postpones alarm for 10 minutes,Snooze for 10 minutes,یادآوری دوباره ۱۰ دقیقه دیگر,Not deletion.
+FA-038,productivity,Deadline for work item,Due date,مهلت انجام,Not payment سررسید by default.
+FA-039,productivity,Stop timer temporarily,Pause,توقف موقت,Preserve resumability.
+FA-040,productivity,Habit consecutive days,7-day streak,۷ روز پیاپی,Avoid unexplained استریک.
+FA-041,productivity,Recurring calendar event,Repeat every week,تکرار هفتگی,Do not change recurrence.
+FA-042,productivity,Private note archived not deleted,Archive note,بایگانی یادداشت,Do not say حذف.
+FA-043,tools,File clipboard action,Copy,کپی,Familiar digital vocabulary.
+FA-044,tools,Copy recovered files to device,Recover files,بازیابی فایل‌ها,No guarantee of success.
+FA-045,tools,Delete only temporary app cache,Clear cache,پاک کردن حافظه پنهان,Not clear data.
+FA-046,tools,Device screen video capture,Screen recording,ضبط صفحه‌نمایش,Not تصویر صفحه (screenshot).
+FA-047,tools,OCR result extraction,Extract text,استخراج متن,Not transcription from audio.
+FA-048,tools,Convert recorded speech into words,Transcribe audio,تبدیل صدا به متن,Natural general UI.
+FA-049,tools,PDF output with fewer bytes,Compress PDF,کم کردن حجم PDF,Not split or archive necessarily.
+FA-050,tools,Same file name at destination,Keep both,نگه‌داشتن هر دو فایل,Do not overwrite.
+FA-051,commerce,Payment status uncertain,Awaiting bank confirmation,در انتظار تأیید بانک,Do not assert failure.
+FA-052,commerce,Refund of part only,Partial refund,بازپرداخت بخشی از مبلغ,Do not promise full refund.
+FA-053,commerce,Order dispatch tracking,Track order,پیگیری سفارش,Not دنبال کردن دستور.
+FA-054,commerce,"Subscription auto-renew disabled, access unchanged",Auto-renewal cancelled,تمدید خودکار لغو شد,Do not say subscription ended.
+FA-055,commerce,Balance displayed with explicit source unit,Balance: {amount} IRR,موجودی: {amount} ریال,No toman conversion.
+FA-056,commerce,Financial bill deadline,Due date,تاریخ سررسید,Not task deadline.
+FA-057,digital,AI still producing output,Stop generating,توقف تولید,Not توقف ساخت‌وساز.
+FA-058,digital,System usage quota exhausted,You've reached your usage limit.,به سقف مجاز استفاده رسیده‌اید.,No invented reset time.
+FA-059,digital,API key becomes invalid,Revoke key,لغو اعتبار کلید,Not delete data.
+FA-060,digital,Access to project permits viewing only,Read-only access,دسترسی فقط برای مشاهده,No edit rights.
+FA-061,digital,User edits already sent message,Edit message,ویرایش پیام,Do not imply unsent draft.
+FA-062,digital,Social post shown at top,Pin post,سنجاق کردن پست,Not pin code.
+FA-063,local-services,Book doctor visit,Book appointment,رزرو نوبت,Not خرید بلیت.
+FA-064,local-services,"Appointment rescheduled, not cancelled",Reschedule,تغییر زمان نوبت,Preserve appointment.
+FA-065,local-services,Property area,Floor area: {area} m²,متراژ: {area} مترمربع,Keep number and unit.
+FA-066,local-services,User may optionally grant location access,Allow location access to find nearby services.,برای پیدا کردن خدمات اطراف، اجازه دسترسی به موقعیت مکانی را بدهید.,Do not claim access mandatory.
+FA-067,football,"Game ended level, not postponed",Draw,تساوی,"Draw means score equality, not lottery."
+FA-068,football,Team earned promotion to upper division,Promoted,صعود کرد,Not promoted advertising.
+FA-069,football,League ranking column for matches played,Played,بازی,Not played media.
+FA-070,football,"Live match, referee adds five minutes at end of second half",5 minutes added time,۵ دقیقه وقت تلف‌شده,Do not confuse extra time.
+FA-071,football,Knockout extra period after 90 minutes,Extra time,وقت اضافه,Distinct from stoppage time.
+FA-072,football,Player omitted from starting eleven but available on bench,On the bench,روی نیمکت,Not injured or suspended.
+FA-073,football,Stat for chances where a shot would enter goal but is saved or blocked by last defender,Shots on target,شوت در چارچوب,Preserve metric; no generic shots.
+FA-074,football,Player acquired on temporary loan,On loan,قرضی,Not a financial loan.
+FA-075,football,Club football results of last five games,Recent form,عملکرد اخیر,Not application form.
+FA-076,football,Goal not awarded after review,Goal disallowed,گل مردود اعلام شد,Do not call the match cancelled.
+FA-077,sports,Current tennis game score at 40–40,Deuce,تساوی,Context-specific tennis score; دیوس is acceptable for experts.
+FA-078,sports,Exercise session paused; elapsed time retained,Resume,ادامه تمرین,Not résumé or restarting.
+FA-079,sports,Planned recovery without exercise,Rest day,روز استراحت,Not public holiday.
+FA-080,sports,Fitness data: recorded best weight lifted,Personal best,رکورد شخصی,Not best person.
+FA-081,sports,Calories remaining within daily allowance,Remaining calories,کالری باقی‌مانده,Not burned calories.
+FA-082,productivity,Move task to a later date without deleting it,Defer,موکول کردن به بعد,Not cancelling.
+FA-083,productivity,Reminder alert temporarily dismissed until ten minutes later,Snooze for 10 minutes,۱۰ دقیقه دیگر یادآوری کن,Not sleep mode.
+FA-084,productivity,"All tasks dated before today, incomplete",Overdue,عقب‌افتاده,Not expired or deleted.
+FA-085,productivity,Recurring event edit only the chosen instance,This event only,فقط همین رویداد,Do not apply to all series.
+FA-086,productivity,Progress of consecutive daily habit completion,You have a 7-day streak,۷ روز پیاپی به برنامه‌تان پایبند بوده‌اید,Avoid translating streak as strip.
+FA-087,tools,Stop recording but preserve captured audio,Stop recording,پایان ضبط,Do not imply discard.
+FA-088,tools,Access a shared folder without edit permissions,View only,فقط مشاهده,Not editable.
+FA-089,tools,Replace existing file with another version,Overwrite existing file?,فایل موجود جایگزین شود؟,State replacement rather than edit.
+FA-090,tools,"Clipboard action copying a file path, not file contents",Copy path,کپی مسیر فایل,Preserve object.
+FA-091,tools,Disk quota for user; cleanup is not automatic,Free up space,خالی‌کردن فضا,Not free storage plan.
+FA-092,tools,OCR succeeded but accuracy may vary,Review recognized text,متن شناسایی‌شده را بررسی کنید,No guarantee of accuracy.
+FA-093,general-ui,Disabling a setting but preserving related data,Turn off,غیرفعال کردن,Not delete.
+FA-094,general-ui,Confirm no action and dismiss dialog,Not now,فعلاً نه,Not never.
+FA-095,general-ui,Undo deletion while recoverable,Undo,بازگردانی,Not cancel already completed operation.
+FA-096,general-ui,User may leave comments blank,Optional,اختیاری,Not mandatory.
+FA-097,commerce,Card charged; merchant has not received settlement,Awaiting settlement,در انتظار تسویه,Not payment failed.
+FA-098,commerce,Refund requested but money has not yet been returned,Refund requested,درخواست بازپرداخت ثبت شد,No completed refund claim.
+FA-099,commerce,Customer pays exactly quoted amount with currency token,Pay {amount} IRR,پرداخت {amount} ریال,Do not convert rial to toman.
+FA-100,digital,A message queued but not yet sent,Queued,در صف ارسال,Not sent.
+FA-101,digital,App connected to cloud but last backup failed,Last backup failed,آخرین پشتیبان‌گیری ناموفق بود,Do not say offline.
+FA-102,digital,Output can be regenerated but may differ,Regenerate,تولید دوباره,Not restore previous answer.
+FA-103,general-ui,Password requirement has a negation and quantity,Do not use fewer than {min} characters,رمز عبور باید حداقل {min} کاراکتر باشد,"Keep minimum, not maximum."
+FA-104,general-ui,Privacy option stops collection only going forward,Stop collecting activity data,توقف جمع‌آوری اطلاعات فعالیت,Do not claim past data erased.
+FA-105,general-ui,"Permanent deletion confirmed, no recovery",This cannot be undone,این کار قابل بازگشت نیست,No suggestion of recovery.
+FA-106,general-ui,Temporary backend outage; no known cause,Service temporarily unavailable,سرویس موقتاً در دسترس نیست,Do not invent internet issue.
+FA-107,general-ui,Secondary action dismisses a delete confirmation; does not delete anything,Cancel,انصراف,Not لغو حذف if nothing has begun.
+FA-108,general-ui,Stop a scheduled download before it starts,Cancel,لغو دانلود,Name operation; not withdraw from membership.
+FA-109,general-ui,Stop a running timer and discard elapsed time; not pause,Cancel session,لغو جلسه,Do not imply session can resume.
+FA-110,general-ui,Leave a waiting list voluntarily,Withdraw,انصراف از فهرست انتظار,Not برداشت or کنار کشیدن.
+FA-111,general-ui,Undo last formatting change; editor supports undo,Undo,بازگرداندن تغییر,Not cancel running operation.
+FA-112,general-ui,Dismiss an informational banner without changing data,Dismiss,بستن,No deletion or account exit.
+FA-113,general-ui,"Remove a saved address from favorites, not delete address",Remove,حذف از علاقه‌مندی‌ها,Distinguish list removal and data deletion.
+FA-114,general-ui,Email address must be unique; syntax is valid but address already registered,Email already in use,این ایمیل قبلاً ثبت شده است.,Not invalid email format.
+FA-115,general-ui,Username is allowed but taken by another person,This username is taken,این نام کاربری قبلاً انتخاب شده است.,Not username occupied literally.
+FA-116,general-ui,Required field left blank; no validation other than requiredness,This field is required,تکمیل این فیلد الزامی است.,Do not claim invalid value.
+FA-117,general-ui,Optional permission; user can still continue without it,Not now,فعلاً نه,Do not turn into mandatory instruction.
+FA-118,general-ui,Button resumes previously paused operation,Resume,ادامه,Not رزومه or شروع دوباره.
+FA-119,general-ui,"Recreate a fresh copy from a template, original stays unchanged",Duplicate,ایجاد نسخه کپی,Not تکرار operation.
+FA-120,general-ui,"Account deletion will be scheduled, not immediate",Your deletion request has been received.,درخواست حذف حساب دریافت شد.,Do not say account deleted.
+FA-121,general-ui,Only active membership grants access; trial is not enough,This feature is only available to active subscribers.,این قابلیت فقط برای کاربران دارای اشتراک فعال در دسترس است.,Preserve only active membership.
+FA-122,general-ui,User has {count} unread messages; count may be zero,{count} unread messages,{count} پیام خوانده‌نشده,Keep exact variable; noun usually singular.
+FA-123,general-ui,A button copies a value; does not send anything,Copy to clipboard,کپی,If clipboard needs to be explicit: کپی در حافظه موقت.
+FA-124,general-ui,App suggests previous incomplete form; data was preserved,Pick up where you left off,ادامه از همان‌جا,Do not mirror English metaphor.
+FA-125,general-ui,"Empty search results, data exists outside search",Nothing matches your search.,نتیجه‌ای برای جست‌وجوی شما پیدا نشد.,Do not claim no stored data.
+FA-126,general-ui,"User lacks access to page, page exists",You don't have access to this page.,اجازه دسترسی به این صفحه را ندارید.,Do not imply not found.
+FA-127,football,Group stage rankings of teams,Group standings,جدول گروه‌ها,Not وضعیت ایستاده.
+FA-128,football,"Match moved to a later date, not necessarily known yet",Postponed,به تعویق افتاده,Not cancelled.
+FA-129,football,Match temporarily interrupted by weather,Suspended,بازی موقتاً متوقف شده است.,Not player ban or match cancelled.
+FA-130,football,Player serving disciplinary ban,Suspended,محروم,Not معلق or injured.
+FA-131,football,Additional time due to stoppages in first half,Added time,وقت‌های تلف‌شده,Not extra time after draw.
+FA-132,football,Two extra periods after normal time in knockout match,Extra time,وقت اضافه,Do not confuse with stoppage time.
+FA-133,football,Combined result of two legs,Aggregate score,نتیجه مجموع دو بازی,Not league points.
+FA-134,football,Goalkeeper stops on-target shot,Save,مهار,Not ذخیره.
+FA-135,football,Button stores match in a user's favorites list,Save,افزودن به علاقه‌مندی‌ها,Not goalkeeper save.
+FA-136,football,Historical results between the two teams,Head to head,دیدارهای رودررو,Not سر به سر.
+FA-137,football,Team performance over last five games,Form,عملکرد اخیر تیم,Not فرم ثبت‌نام.
+FA-138,football,A player replaced by another; no penalty,Substitution,تعویض,Not replacement of an app setting.
+FA-139,football,Player sent off with second yellow,Second yellow card,کارت زرد دوم,Do not omit second.
+FA-140,football,All goals against the team in season,Goals conceded,گل خورده,Not پذیرفته شده.
+FA-141,football,Match goal overturned after VAR review,Goal disallowed,گل مردود اعلام شد.,Not ordinary miss or cancellation of match.
+FA-142,football,League leaders based on points,Top of the table,صدر جدول,Not بالای میز.
+FA-143,football,"Notification for a specific ongoing match, minute placeholder",Goal in minute {minute},گل در دقیقه {minute},Preserve minute token; no invented team.
+FA-144,football,"Result after regular time, excludes extra time",After 90 minutes,پس از ۹۰ دقیقه,Not final result if extra time follows.
+FA-145,football,Label for upcoming schedule in next several days,Upcoming matches,بازی‌های پیش‌رو,Not بازی‌های بالا آمده.
+FA-146,sports,Basketball score tied after normal time,Overtime,وقت اضافه,Not کار اضافه.
+FA-147,sports,Tennis match result in individual sets,Set scores,نتایج ست‌ها,Not تنظیم امتیازها.
+FA-148,sports,Running personal best improved; no race win implied,New personal best,رکورد شخصی جدید,Not champion.
+FA-149,sports,One repetition remaining in current gym set,One rep left,یک تکرار باقی مانده است.,Not one full workout remaining.
+FA-150,sports,Button pauses exercise timer without discarding session,Pause,توقف موقت,Not پایان تمرین.
+FA-151,sports,Skip a single movement but continue the workout,Skip exercise,رد کردن حرکت,Not skip entire session.
+FA-152,sports,Rest between exercise sets,Rest,استراحت,Not باقی‌مانده quantity.
+FA-153,sports,Bodyweight workout without equipment,No equipment required,بدون نیاز به تجهیزات,Not exercise guarantee.
+FA-154,sports,Food calories estimated from a photograph,Estimated calories: {calories},کالری تخمینی: {calories},Preserve estimated qualifier and token.
+FA-155,sports,"User recorded breakfast, not entire day",Meal logged,وعده غذایی ثبت شد.,Not nutrition goal achieved.
+FA-156,sports,"Weight increased from baseline, no positive/negative judgement",Weight change: {delta} kg,تغییر وزن: {delta} کیلوگرم,Keep sign and unit.
+FA-157,productivity,Task past its deadline and incomplete,Overdue,عقب‌افتاده,Not expired subscription.
+FA-158,productivity,Task deliberately postponed to another day,Snoozed,به تعویق افتاده,Not انجام‌شده.
+FA-159,productivity,Temporarily postpone reminder notification by 10 minutes,Snooze for 10 minutes,۱۰ دقیقه دیگر یادآوری کن,Button may use «یادآوری پس از ۱۰ دقیقه» for respectful voice.
+FA-160,productivity,Habit chain of consecutive days,Streak: {days} days,{days} روز پیاپی,Not نوار or streak of color.
+FA-161,productivity,User skipped tracking one day; do not imply failure,You haven't logged today yet.,هنوز فعالیت امروز را ثبت نکرده‌اید.,Not user missed the habit itself.
+FA-162,productivity,"Finish checklist item, but not delete it",Mark as done,علامت‌گذاری به‌عنوان انجام‌شده,Short action «انجام شد» if clear.
+FA-163,productivity,A task returns to incomplete state,Mark as not done,علامت‌گذاری به‌عنوان انجام‌نشده,Not delete task.
+FA-164,productivity,Actual time spent on a task,Time spent,زمان صرف‌شده,Not time remaining.
+FA-165,productivity,Duration remaining for a focus session,Time left,زمان باقی‌مانده,Not free time.
+FA-166,productivity,Recurring task every other day,Repeat every other day,یک روز در میان تکرار شود,Not every two days if schedule semantics differ.
+FA-167,productivity,"All-day event, no time of day",All day,تمام روز,Not every day.
+FA-168,productivity,Review flashcards that are due for spaced repetition,Due for review,زمان مرور رسیده است.,Not task payment due.
+FA-169,productivity,Only task title is missing; not entire task invalid,Give your task a title.,عنوان کار را وارد کنید.,Not name your duty literally.
+FA-170,tools,"Phone device memory space, not RAM",Free up storage,خالی کردن فضای ذخیره‌سازی,Do not imply RAM performance.
+FA-171,tools,Unpack contents of a zip archive,Extract,استخراج فایل‌ها,Not extract image text.
+FA-172,tools,Recognize text in a photo,Extract text,استخراج متن,Not archive extraction.
+FA-173,tools,Image search did not detect text in successfully analyzed photo,No text detected,متنی در تصویر شناسایی نشد.,Not OCR failed.
+FA-174,tools,Document upload failed because actual network was interrupted,Connection lost. Upload paused.,اتصال قطع شد. بارگذاری موقتاً متوقف شد.,Do not imply upload cancelled or lost.
+FA-175,tools,"After upload, app converts file; not yet available",Processing file…,در حال پردازش فایل…,Not saved or conversion completed.
+FA-176,tools,"Permission to read files only, not change them",Read-only access,دسترسی فقط برای خواندن,Do not imply edit permission.
+FA-177,tools,Restore an archived file to active list,Unarchive,خارج کردن از بایگانی,Not recover deleted file.
+FA-178,tools,"Device found through Bluetooth, not connected yet",Device found,دستگاه پیدا شد.,Not connection established.
+FA-179,tools,Compression reduced file size by exact percentage,Size reduced by {percent}%,حجم فایل {percent}٪ کمتر شد.,Preserve percent placeholder and numeric meaning.
+FA-180,tools,"Password generator produces a suggestion, not password change",Generate password,ساخت رمز عبور,Not change account password.
+FA-181,commerce,"Card charged, status still uncertain",We're checking your payment.,در حال بررسی وضعیت پرداخت هستیم.,Do not ask to pay again or claim refund.
+FA-182,commerce,Funds were returned to original card,Refund completed,بازپرداخت انجام شد.,Not just request registered.
+FA-183,commerce,Coupon valid only above minimum basket amount,Valid on orders over {amount} toman,معتبر برای سفارش‌های بیش از {amount} تومان,Strictly greater; do not change to at least or rial.
+FA-184,commerce,Button applies promo code; payment not submitted,Apply,اعمال کد تخفیف,Not درخواست or پرداخت.
+FA-185,commerce,Customer chooses to continue without adding product,Continue shopping,ادامه خرید,Not keep browsing translated literally.
+FA-186,commerce,"Shipping carrier has received item, not delivered to customer",Shipped,ارسال شد,Not تحویل داده شد.
+FA-187,commerce,"Return request accepted, refund still pending",Return approved,درخواست مرجوعی تأیید شد.,No refund completed claim.
+FA-188,commerce,Automatic subscription renewal disabled; current period remains,Auto-renewal is off.,تمدید خودکار غیرفعال است.,Do not say اشتراک لغو شد.
+FA-189,commerce,Amount owed after partial repayment,Remaining balance,مانده بدهی,Not account available balance.
+FA-190,digital,A message is saved as draft; not transmitted,Draft saved,پیش‌نویس ذخیره شد.,Not message sent.
+FA-191,digital,"Regenerate AI output with same prompt, may differ",Try another response,تولید دوباره پاسخ,Not restore old response.
+FA-192,digital,"Quota is exhausted until known reset, no time supplied",You've reached your limit.,به سقف مجاز استفاده رسیده‌اید.,No made-up reset time.
+FA-193,digital,"Service may be unavailable to some users, uncertainty retained",Some users may experience delays.,ممکن است برخی کاربران با تأخیر روبه‌رو شوند.,Do not assert all users affected.
+FA-194,digital,Invitation sent but acceptance pending,Invitation sent,دعوت‌نامه ارسال شد.,Not member joined.
+FA-195,digital,"Permission revoked for future access, shared file remains",Access removed,دسترسی لغو شد.,Not file deleted.
+FA-196,digital,Notification will be muted but chat still accessible,Mute this conversation,بی‌صدا کردن این گفتگو,Not block contact.
+FA-197,digital,Account name appears as variable in a privacy-sensitive UI,Allow {name} to view this file?,به {name} اجازه مشاهده این فایل را می‌دهید؟,Preserve variable and read-only meaning.
