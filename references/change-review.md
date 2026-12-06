@@ -4,6 +4,14 @@
 
 ## Commands
 
+For large resources, start with a bounded scope report:
+
+```bash
+python scripts/review_changes.py en.arb fa.arb --summary --compact
+```
+
+The summary counts required reviews, reasons (including possible staleness), removed keys and structural issues. It deliberately omits individual message text and is **not** an approval or a passed gate. Inspect the full manifest in relevant batches before approval; use the same baseline arguments for every mode. `--compact` also works for full, fluency and ratings outputs. The manifest includes structural comparison; avoid redundant verification of the same unchanged resources.
+
 Run from the skill directory:
 
 ```bash

@@ -9,6 +9,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+from collections import Counter
 from pathlib import Path
 
 from verify_locale import compare, load
@@ -155,6 +156,24 @@ def assess(manifest, ratings, minimum_review_kind="self"):
             'note': 'Checks recorded judgments only. Removed keys, actual UI behavior, framework parsing, reviewer independence and language quality still require verification.'}
 
 
+def summarize(manifest):
+    """Report review scope without emitting message text or review decisions."""
+    reasons = Counter(reason for row in manifest['rows'] for reason in row['reasons'])
+    kinds = Counter(issue['kind'] for issue in manifest['structural_issues'])
+    return {
+        'manifest_id': manifest['manifest_id'],
+        'mode': manifest['mode'],
+        'source_strings': manifest['source_strings'],
+        'target_strings': manifest['target_strings'],
+        'review_required': len(manifest['rows']),
+        'reasons': dict(sorted(reasons.items())),
+        'removed_key_count': len(manifest['removed_keys']),
+        'structural_issue_count': len(manifest['structural_issues']),
+        'structural_issue_kinds': dict(sorted(kinds.items())),
+        'note': 'Scope only; not a passed review. Inspect required rows, removed keys and structural issues in the full manifest.',
+    }
+
+
 def main():
     """Run the read-only CLI with JSON output and useful exit codes."""
     parser = argparse.ArgumentParser(description=__doc__)
@@ -162,19 +181,21 @@ def main():
     parser.add_argument('target', type=Path)
     parser.add_argument('--previous-source', type=Path)
     parser.add_argument('--previous-target', type=Path)
-    parser.add_argument('--fluency-only', action='store_true')
-    parser.add_argument('--ratings', type=Path)
+    modes = parser.add_mutually_exclusive_group()
+    modes.add_argument('--fluency-only', action='store_true')
+    modes.add_argument('--ratings', type=Path)
+    modes.add_argument('--summary', action='store_true', help='Counts only; does not establish approval')
+    parser.add_argument('--compact', action='store_true', help='Emit JSON without formatting whitespace')
     parser.add_argument('--minimum-review-kind', choices=tuple(REVIEW_RANK), default='self')
     args = parser.parse_args()
-    if args.fluency_only and args.ratings:
-        parser.error('--fluency-only and --ratings are mutually exclusive')
     try:
         manifest = prepare(args.source, args.target, args.previous_source, args.previous_target)
         result = (assess(manifest, json.loads(args.ratings.read_text(encoding='utf-8-sig')), args.minimum_review_kind)
-                  if args.ratings else fluency_view(manifest) if args.fluency_only else manifest)
+                  if args.ratings else fluency_view(manifest) if args.fluency_only else summarize(manifest) if args.summary else manifest)
     except (OSError, ValueError, TypeError) as exc:
         parser.exit(2, f'Review input invalid: {exc}\n')
-    print(json.dumps(result, ensure_ascii=False, indent=2))
+    print(json.dumps(result, ensure_ascii=False, indent=None if args.compact else 2,
+                     separators=(',', ':') if args.compact else None))
     return 1 if args.ratings and not result['gate_met'] else 0
 
 

@@ -7,7 +7,7 @@
 Natural Iranian Persian (`fa-IR`) for every application and website.<br>
 A context-aware localization and editorial skill for Claude Code.
 
-![Version](https://img.shields.io/badge/version-10.0.0-0d9488?style=flat-square) ![Locale](https://img.shields.io/badge/locale-fa--IR-2563eb?style=flat-square) ![Claude Code](https://img.shields.io/badge/Claude%20Code-Skill-d97757?style=flat-square) ![Dependencies](https://img.shields.io/badge/Python-standard%20library-3776ab?style=flat-square)
+![Version](https://img.shields.io/badge/version-11.0.0-0d9488?style=flat-square) ![Locale](https://img.shields.io/badge/locale-fa--IR-2563eb?style=flat-square) ![Claude Code](https://img.shields.io/badge/Claude%20Code-Skill-d97757?style=flat-square) ![Dependencies](https://img.shields.io/badge/Python-standard%20library-3776ab?style=flat-square)
 
 [Quick start](#quick-start) · [How it works](#how-it-works) · [Quality tools](#quality-tools) · [Documentation](#documentation) · [فارسی](README.fa.md)
 
@@ -43,7 +43,7 @@ These are contextual illustrations, not global replacement rules.
 - **Universal localization:** any product, audience, platform or subject matter, including unfamiliar terminology and new features.
 - **Native-language editorial workflow:** Persian sentence structure, idiomatic collocations, contemporary vocabulary, appropriate register and consistent tone.
 - **Context before vocabulary:** infer the actual interaction, state and consequence before writing; never depend on a fixed word list.
-- **Adaptive context loading:** lightweight guidance for routine changes and deeper review only when needed.
+- **Low-overhead by design:** compact activation instructions, selective references, no routine network calls or subagents, and bounded local output.
 - **Change-aware review:** identify new, changed and potentially stale translations; prevent outdated review decisions from passing after text changes.
 - **Engineering safeguards:** preserve locale keys, placeholders, ARB metadata, ICU branches, markup and application behavior.
 - **Local, dependency-free tools:** terminology lookup, linguistic warning scans, locale comparison, corpus analysis and evaluation.
@@ -111,6 +111,17 @@ flowchart TD
 
 The skill first understands the product rather than assuming a domain. It then uses project-approved language, relevant references and targeted research only as needed. Its general decision procedure applies even when no existing terminology entry or reference matches.
 
+## Lightweight by design
+
+A compact core prompt handles routine writing. Additional guidance loads only for real ambiguity, technical checks or broader reviews. Research and extra model reviews are conditional, not part of every interaction. No required MCP server, dependency installation, API key or background process.
+
+| Instruction footprint | v10 | v11 |
+| --- | ---: | ---: |
+| Core `SKILL.md` (UTF-8 bytes) | 9,799 | 5,017 (49% smaller) |
+| Optional persistent `CLAUDE.md` snippet (UTF-8 bytes) | 579 | 251 (57% smaller) |
+
+These are measured file sizes, not Claude tokenizer counts or guarantees of cost, latency or accuracy. The full terminology, evidence and evaluation resources remain available without being loaded by default. See [performance guidance](references/performance.md).
+
 ## Quality tools
 
 Run from the skill directory using Python 3 (3.10+ recommended). No third-party packages are required.
@@ -130,6 +141,8 @@ python scripts/lookup.py 'Cancel'
 python scripts/evidence.py --query 'concept' --limit 8
 python scripts/audit.py /path/to/fa.arb --compact
 python scripts/verify_locale.py /path/to/en.arb /path/to/fa.arb --compact
+python scripts/review_changes.py /path/to/en.arb /path/to/fa.arb --summary --compact
+# For the actual review, export the full manifest when needed:
 python scripts/review_changes.py /path/to/en.arb /path/to/fa.arb > review.json
 python -m unittest discover -s tests -v
 ```
@@ -140,7 +153,9 @@ For incremental reviews, add `--previous-source` and `--previous-target`. See [c
 
 | Guide | Purpose |
 | --- | --- |
-| [SKILL.md](SKILL.md) | Core instructions and adaptive workflow |
+| [SKILL.md](SKILL.md) | Compact core instructions and adaptive workflow |
+| [Performance](references/performance.md) | Context budget and reproducible measurements |
+| [Reference index](references/reference-index.md) | Load only relevant supporting guidance |
 | [Persian editorial guide](references/native-editor-fa.md) | Native sentence-level judgment and fluency |
 | [Universal domain discovery](references/universal-domain.md) | Adapt to any unfamiliar product or subject |
 | [Engineering](references/engineering.md) | Safe localization implementation |
@@ -156,7 +171,7 @@ For incremental reviews, add `--previous-source` and `--previous-target`. See [c
 
 ## Quality and transparency
 
-Version 10 retains the previous research, optional guidance, 950 curated terminology entries and 197 authored linguistic evaluation scenarios. The new evidence index documents 21 additional distinct Cafe Bazaar app descriptions, one cross-store comparison and one first-party website. These are short, traceable observations, not verified in-app labels or market-frequency estimates. The local automated suite validates code behavior, not native-speaker language quality. The terminology resource is neither exhaustive nor a statistically representative corpus. The documented app-store research is limited; the earlier 500-app target has not been achieved.
+Version 11 retains the previous research, optional guidance, 950 curated terminology entries and 197 authored linguistic evaluation scenarios. The existing evidence index documents 21 additional distinct Cafe Bazaar app descriptions, one cross-store comparison and one first-party website. These are short, traceable observations, not verified in-app labels or market-frequency estimates. The local automated suite validates code behavior, not native-speaker language quality. The terminology resource is neither exhaustive nor a statistically representative corpus. The documented app-store research is limited; the earlier 500-app target has not been achieved.
 
 No claim of zero errors or 100× language accuracy is made. Automated checks and recorded approvals do not establish reviewer independence or linguistic correctness. Important translations should be evaluated in their actual interface, and consequential copy should receive qualified independent review. This project is not affiliated with Anthropic or any app marketplace.
 

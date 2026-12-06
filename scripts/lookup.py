@@ -23,14 +23,29 @@ def load_rows(path=TABLE):
 def lookup(rows, query, domain=None, limit=30):
     """Rank exact and token matches; prefer the requested domain when specified."""
     q = norm(query); tokens = set(q.split()); found=[]
+    domain_key = norm(domain) if domain else None
     if not q: return {'query':query,'domain':domain,'matches':0,'results':[]}
     for r,en,fa,d in rows:
-        if domain and d != norm(domain): continue
+        if domain and d != domain_key: continue
         hay = en + ' ' + fa
         score = 100 if q in (en,fa) else 60 if en.startswith(q+' ') or fa.startswith(q+' ') else 40 if ' '+q+' ' in ' '+hay+' ' else 20 if tokens <= set(hay.split()) else 10 if q in hay else 0
         if score: found.append((score,r))
     found.sort(key=lambda t:(-t[0],t[1]['domain'],t[1]['concept'],t[1]['persian']))
     return {'query':query,'domain':domain,'matches':len(found),'results':[r for _,r in found[:max(0,limit)]]}
+
+def lookup_batch(rows, queries, domain=None, limit=30):
+    """Reuse equivalent queries while preserving original labels and order."""
+    cache = {}
+    results = []
+    for item in queries:
+        query = item if isinstance(item, str) else item['query']
+        selected = domain if isinstance(item, str) else item.get('domain', domain)
+        key = (norm(query), norm(selected) if selected else None, limit)
+        if key not in cache:
+            cache[key] = lookup(rows, query, selected, limit)
+        results.append({**cache[key], 'query': query, 'domain': selected})
+    return results
+
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
@@ -45,7 +60,7 @@ def main():
             if not isinstance(queries,list) or len(queries)>1000: raise ValueError('expected a list of at most 1000 queries')
             if any(not isinstance(q,str) and (not isinstance(q,dict) or not isinstance(q.get('query'),str) or (q.get('domain') is not None and not isinstance(q['domain'],str))) for q in queries): raise ValueError('queries must be strings or objects with query and optional domain')
         except (ValueError,OSError) as exc: p.error(str(exc))
-        results=[lookup(rows,q if isinstance(q,str) else q['query'],a.domain if isinstance(q,str) else q.get('domain',a.domain),a.limit) for q in queries]
+        results=lookup_batch(rows,queries,a.domain,a.limit)
         print(json.dumps(results,ensure_ascii=False,separators=(',',':')));return
     result=lookup(rows,a.query,a.domain,a.limit)
     if a.json: print(json.dumps(result,ensure_ascii=False,separators=(',',':')));return
